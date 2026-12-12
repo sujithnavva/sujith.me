@@ -1,1 +1,876 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="icon" href="/sujith.me/favicon.svg"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#000000"/><meta name="Sujith Navva" content="Cybersecurity Engineer"/><link rel="apple-touch-icon" href="/sujith.me/logo192.png"/><link rel="manifest" href="/sujith.me/manifest.json"/><title>Sujith Navva</title><script defer="defer" src="/sujith.me/static/js/main.4a2fedc8.js"></script><link href="/sujith.me/static/css/main.0321a42e.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sujith Kumar Navva — Cybersecurity Engineer | Securing systems at scale</title>
+<meta name="description" content="Sujith Kumar Navva — Cybersecurity Remediation Engineer at IBM, Singapore. XDR, SIEM, PAM, cloud and application security for regulated banking and payment infrastructure.">
+<style>
+:root{
+  --bg:#050507;--bg2:#0b0b10;--card:#111118;--card2:#171722;
+  --text:#f5f5f7;--muted:#a1a1a6;--dim:#6e6e73;
+  --line:rgba(255,255,255,.09);
+  --blue:#2997ff;--cyan:#64d2ff;--violet:#bf5af2;--green:#30d158;--orange:#ff9f0a;
+  --grad:linear-gradient(92deg,#2997ff 0%,#64d2ff 30%,#bf5af2 65%,#ff6482 100%);
+  --radius:28px;--max:1180px;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.5}
+::selection{background:#2997ff;color:#fff}
+a{color:var(--blue);text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;color:#000;padding:10px 18px;z-index:200;border-radius:0 0 12px 0}
+.skip:focus{left:0}
+/* ---------- progress + nav ---------- */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--grad);z-index:120}
+nav{position:fixed;top:0;left:0;right:0;z-index:110;backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);background:rgba(5,5,7,.62);border-bottom:1px solid var(--line)}
+.nav-in{max-width:var(--max);margin:0 auto;padding:0 24px;height:56px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:700;letter-spacing:-.02em;font-size:17px}
+.logo svg{flex:none}
+.nav-links{display:flex;gap:28px;font-size:13.5px}
+.nav-links a{color:#d6d6da;transition:color .25s}
+.nav-links a:hover{color:#fff}
+.nav-cta{background:#f5f5f7;color:#000!important;padding:7px 16px;border-radius:980px;font-weight:600;transition:transform .25s var(--ease),background .25s}
+.nav-cta:hover{transform:scale(1.05)}
+@media(max-width:760px){.nav-links a:not(.nav-cta){display:none}}
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:130px 24px 90px;overflow:hidden}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(ellipse 75% 60% at 50% 42%,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 75% 60% at 50% 42%,#000 30%,transparent 75%)}
+.orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;pointer-events:none;will-change:transform}
+.orb1{width:560px;height:560px;background:#0a3d91;top:-180px;left:-120px;animation:drift 16s ease-in-out infinite alternate}
+.orb2{width:480px;height:480px;background:#4a1068;bottom:-200px;right:-100px;animation:drift 20s ease-in-out infinite alternate-reverse}
+.orb3{width:300px;height:300px;background:#063a3a;top:38%;right:16%;opacity:.4;animation:drift 13s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(70px,45px) scale(1.12)}}
+.radar{position:absolute;top:50%;left:50%;width:min(880px,140vw);aspect-ratio:1;transform:translate(-50%,-54%);opacity:.5;pointer-events:none}
+.radar .sweep{transform-origin:50% 50%;animation:sweep 9s linear infinite}
+@keyframes sweep{to{transform:rotate(360deg)}}
+.hero-in{position:relative;z-index:2;max-width:980px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);border:1px solid rgba(100,210,255,.35);background:rgba(100,210,255,.07);padding:8px 18px;border-radius:980px;margin-bottom:30px}
+.pulse{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(48,209,88,.6);animation:pulse 2.2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(48,209,88,0)}100%{box-shadow:0 0 0 0 rgba(48,209,88,0)}}
+h1{font-size:clamp(52px,10.5vw,128px);line-height:.98;letter-spacing:-.035em;font-weight:800}
+h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-name{margin-top:30px;font-size:clamp(20px,3vw,28px);font-weight:600;letter-spacing:-.01em}
+.hero-sub{margin:14px auto 0;max-width:680px;font-size:clamp(16px,2.2vw,20px);color:var(--muted)}
+.hero-sub strong{color:#e8e8ec;font-weight:600}
+.hero-btns{margin-top:42px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:15px 32px;border-radius:980px;font-size:16px;font-weight:600;border:1px solid transparent;cursor:pointer;transition:transform .3s var(--ease),box-shadow .3s,background .3s;font-family:inherit}
+.btn-primary{background:#0071e3;color:#fff}
+.btn-primary:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 14px 40px rgba(0,113,227,.45)}
+.btn-ghost{background:rgba(255,255,255,.06);color:var(--text);border-color:var(--line);backdrop-filter:blur(10px)}
+.btn-ghost:hover{transform:translateY(-2px);background:rgba(255,255,255,.12)}
+.scroll-hint{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);color:var(--dim);font-size:12px;letter-spacing:.22em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:10px;z-index:2}
+.scroll-hint::after{content:"";width:1px;height:44px;background:linear-gradient(var(--dim),transparent);animation:drip 2s var(--ease) infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+/* ---------- layout ---------- */
+section{position:relative;padding:clamp(84px,12vw,150px) 24px}
+.wrap{max-width:var(--max);margin:0 auto}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);margin-bottom:16px}
+h2{font-size:clamp(38px,6vw,68px);line-height:1.04;letter-spacing:-.03em;font-weight:800;max-width:820px}
+h2 .dim{color:var(--dim)}
+.lede{margin-top:22px;font-size:clamp(17px,2.3vw,21px);color:var(--muted);max-width:760px}
+.lede strong{color:#e8e8ec}
+.reveal{opacity:0;transform:translateY(44px);transition:opacity .95s var(--ease),transform .95s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}
+/* ---------- metrics ---------- */
+.metrics{padding-top:20px}
+.metric-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.metric{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:36px 28px;position:relative;overflow:hidden;transition:transform .45s var(--ease),border-color .45s}
+.metric:hover{transform:translateY(-6px);border-color:rgba(100,210,255,.4)}
+.metric::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(41,151,255,.14),transparent 45%);opacity:0;transition:opacity .4s}
+.metric:hover::before{opacity:1}
+.metric .num{font-size:clamp(42px,5vw,60px);font-weight:800;letter-spacing:-.03em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.metric .lbl{margin-top:14px;color:var(--muted);font-size:15px}
+@media(max-width:900px){.metric-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.metric-grid{grid-template-columns:1fr}}
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:16px;margin-top:56px}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+.panel{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:clamp(30px,4vw,48px)}
+.panel h3{font-size:24px;letter-spacing:-.02em;margin-bottom:14px}
+.panel p{color:var(--muted);font-size:16.5px;margin-bottom:14px}
+.panel p strong{color:#e8e8ec}
+.arc{display:flex;flex-direction:column;gap:0}
+.arc-step{display:flex;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.arc-step:last-child{border-bottom:none}
+.arc-dot{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:19px;background:rgba(41,151,255,.12);border:1px solid rgba(41,151,255,.3)}
+.arc-step h4{font-size:16.5px}
+.arc-step p{font-size:14.5px;margin:3px 0 0}
+/* ---------- experience ---------- */
+#experience{background:linear-gradient(180deg,var(--bg),var(--bg2) 18%,var(--bg2) 82%,var(--bg))}
+.timeline{margin-top:64px;position:relative}
+.timeline::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--blue),var(--violet),transparent);opacity:.55}
+.job{position:relative;padding:0 0 26px 52px}
+.job::before{content:"";position:absolute;left:4px;top:34px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--blue);z-index:1}
+.job.now::before{border-color:var(--green);box-shadow:0 0 0 6px rgba(48,209,88,.15)}
+.job-card{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:clamp(28px,4vw,44px);transition:transform .45s var(--ease),border-color .45s}
+.job-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.2)}
+.job-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap}
+.job h3{font-size:clamp(24px,3.4vw,34px);letter-spacing:-.025em}
+.job .role{font-size:17px;color:var(--cyan);font-weight:600;margin-top:4px}
+.when{flex:none;font-size:13.5px;font-weight:600;color:#d6d6da;background:rgba(255,255,255,.07);border:1px solid var(--line);padding:8px 16px;border-radius:980px;white-space:nowrap}
+.when .live{color:var(--green)}
+.job ul{margin-top:24px;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px 34px}
+@media(max-width:820px){.job ul{grid-template-columns:1fr}}
+.job li{color:var(--muted);font-size:15.5px;padding-left:24px;position:relative}
+.job li::before{content:"";position:absolute;left:2px;top:10px;width:7px;height:7px;border-radius:2px;background:var(--grad);transform:rotate(45deg)}
+.job li strong{color:#ececf0}
+/* ---------- projects bento ---------- */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:60px}
+.card{grid-column:span 2;background:linear-gradient(165deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px;position:relative;overflow:hidden;display:flex;flex-direction:column;transition:transform .5s var(--ease),border-color .5s}
+.card.wide{grid-column:span 4}
+.card.half{grid-column:span 3}
+@media(max-width:920px){.card,.card.wide,.card.half{grid-column:span 3}}
+@media(max-width:600px){.card,.card.wide,.card.half{grid-column:span 6}}
+.card:hover{transform:translateY(-7px);border-color:rgba(100,210,255,.45)}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(480px circle at var(--mx,50%) var(--my,50%),rgba(191,90,242,.13),transparent 48%);opacity:0;transition:opacity .45s;pointer-events:none}
+.card:hover::before{opacity:1}
+.card .icon{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;margin-bottom:22px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
+.card .org{font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.card h3{font-size:23px;letter-spacing:-.02em;margin:8px 0 12px;line-height:1.2}
+.card p{color:var(--muted);font-size:15.5px;flex:1}
+.card p strong{color:#ececf0}
+.card .big{font-size:clamp(44px,5vw,64px);font-weight:800;letter-spacing:-.03em;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin:6px 0 14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tag{font-size:12.5px;font-weight:600;color:#cfd8e3;background:rgba(41,151,255,.1);border:1px solid rgba(41,151,255,.25);padding:5px 12px;border-radius:980px}
+/* ---------- skills marquee + grid ---------- */
+.marquee{overflow:hidden;margin:54px -24px 0;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq-track{display:flex;gap:14px;width:max-content;animation:mq 34s linear infinite;padding:4px 0}
+.marquee:hover .mq-track{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.mq-item{flex:none;font-size:15px;font-weight:600;color:#d6d6da;border:1px solid var(--line);background:rgba(255,255,255,.04);padding:11px 22px;border-radius:980px;white-space:nowrap}
+.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+@media(max-width:920px){.skill-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.skill-grid{grid-template-columns:1fr}}
+.skill{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:30px;transition:transform .45s var(--ease),border-color .45s}
+.skill:hover{transform:translateY(-5px);border-color:rgba(255,255,255,.22)}
+.skill h3{font-size:17px;display:flex;align-items:center;gap:11px;margin-bottom:18px}
+.skill h3 .dot{width:10px;height:10px;border-radius:3px;transform:rotate(45deg);flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:13.5px;color:#e3e3e8;background:rgba(255,255,255,.06);border:1px solid var(--line);padding:7px 14px;border-radius:980px;transition:background .25s,transform .25s}
+.chip:hover{background:rgba(41,151,255,.18);transform:translateY(-2px)}
+/* ---------- education ---------- */
+.edu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
+@media(max-width:860px){.edu-grid{grid-template-columns:1fr}}
+.edu{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:36px 32px;transition:transform .45s var(--ease)}
+.edu:hover{transform:translateY(-5px)}
+.edu .deg{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan)}
+.edu h3{font-size:23px;letter-spacing:-.02em;margin:12px 0 6px;line-height:1.25}
+.edu p{color:var(--muted);font-size:15px}
+.edu .yr{margin-top:18px;font-weight:700;color:#e8e8ec}
+.badge{display:inline-block;margin-top:16px;font-size:12.5px;font-weight:700;color:var(--orange);border:1px solid rgba(255,159,10,.4);background:rgba(255,159,10,.08);padding:6px 14px;border-radius:980px}
+/* ---------- contact / footer ---------- */
+#contact{text-align:center;overflow:hidden}
+#contact .orb{opacity:.45}
+#contact h2{margin:0 auto;font-size:clamp(44px,8vw,92px)}
+#contact .lede{margin-left:auto;margin-right:auto}
+.contact-btns{margin-top:44px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative;z-index:2}
+footer{border-top:1px solid var(--line);padding:36px 24px 46px;color:var(--dim);font-size:13.5px}
+.foot-in{max-width:var(--max);margin:0 auto;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.foot-in a{color:var(--muted)}
+.foot-in a:hover{color:#fff}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+  .mq-track{animation:none;flex-wrap:wrap;width:auto}
+}
+
+/* ---------- intro / motion pack ---------- */
+#intro{position:fixed;inset:0;z-index:300;display:grid;place-items:center;overflow:hidden}
+#intro .panel-l,#intro .panel-r{position:absolute;top:0;bottom:0;width:50.5%;background:#050507;transition:transform .75s var(--ease)}
+#intro .panel-l{left:0}#intro .panel-r{right:0}
+#intro.done .panel-l{transform:translateX(-101%)}#intro.done .panel-r{transform:translateX(101%)}
+#intro.gone{display:none}
+.intro-in{position:relative;z-index:2;text-align:center;padding:24px;transition:opacity .35s,transform .35s}
+#intro.done .intro-in{opacity:0;transform:translateY(-16px)}
+.intro-shield path{stroke-dasharray:120;stroke-dashoffset:120;animation:draw 1s var(--ease) forwards}
+.intro-shield .tick{stroke-dasharray:30;stroke-dashoffset:30;animation:draw .5s .75s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.intro-name{margin-top:20px;font-size:clamp(28px,6vw,52px);font-weight:800;letter-spacing:-.03em}
+.intro-name span{display:inline-block;opacity:0;transform:translateY(22px) rotateX(70deg);animation:letterIn .6s var(--ease) forwards}
+@keyframes letterIn{to{opacity:1;transform:none}}
+.intro-term{margin-top:16px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--green);font-size:clamp(13px,2.6vw,16px);min-height:1.5em}
+.intro-skip{margin-top:22px;background:none;border:1px solid var(--line);color:var(--muted);padding:8px 18px;border-radius:980px;cursor:pointer;font:inherit;font-size:13px}
+body.intro-lock{overflow:hidden}
+.hero-el{opacity:0;transform:translateY(34px)}
+body.ready .hero-el{animation:heroIn .95s var(--ease) forwards;animation-delay:calc(var(--i,0)*.13s)}
+@keyframes heroIn{to{opacity:1;transform:none}}
+.grad-anim{background:linear-gradient(92deg,#2997ff,#64d2ff,#bf5af2,#ff6482,#2997ff);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gradShift 7s linear infinite}
+@keyframes gradShift{to{background-position:220% 0}}
+h2.split .w{display:inline-block;overflow:hidden;vertical-align:bottom}
+h2.split .w>span{display:inline-block;transform:translateY(110%);transition:transform .85s var(--ease)}
+h2.split.in .w>span{transform:none}
+.codewin{margin-top:16px;background:#0a0e14;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5);animation:floaty 7s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.codebar{display:flex;align-items:center;gap:8px;padding:14px 18px;background:rgba(255,255,255,.04);border-bottom:1px solid var(--line);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;color:var(--muted)}
+.cdot{width:12px;height:12px;border-radius:50%}
+.codebody{padding:22px 24px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:clamp(12.5px,2.4vw,15px);line-height:1.75;min-height:236px;white-space:pre-wrap;word-break:break-word;color:#c9d1d9}
+.tok-k{color:#ff7b72}.tok-s{color:#a5d6ff}.tok-f{color:#d2a8ff}.tok-c{color:#8b949e;font-style:italic}.tok-n{color:#79c0ff}.tok-g{color:#3fb950}
+.cursor{display:inline-block;width:9px;height:1.15em;background:var(--green);vertical-align:text-bottom;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.journey{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px}
+@media(max-width:760px){.journey{grid-template-columns:repeat(2,1fr)}}
+.jcard{position:relative;background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:22px;padding:26px 20px;text-align:center;overflow:hidden}
+.jcard::after{content:"→";position:absolute;right:-2px;top:50%;transform:translateY(-50%);color:var(--dim);font-size:18px}
+.jcard:last-child::after{display:none}
+.jcard .word{font-size:clamp(22px,3.4vw,32px);font-weight:800;letter-spacing:.04em}
+.jcard .sub{color:var(--muted);font-size:13px;margin-top:6px}
+.logo-rows{margin-top:40px;display:flex;flex-direction:column;gap:14px;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.logo-row{display:flex;gap:14px;width:max-content;animation:mq 38s linear infinite}
+.logo-row.rev{animation:mqRev 44s linear infinite}
+@keyframes mqRev{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.logo-rows:hover .logo-row{animation-play-state:paused}
+.logo-chip{flex:none;display:flex;align-items:center;gap:11px;border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:18px;padding:14px 22px 14px 16px;font-weight:700;font-size:16px;color:#e8e8ec;white-space:nowrap;transition:border-color .3s,background .3s}
+.logo-chip:hover{border-color:rgba(100,210,255,.5);background:rgba(41,151,255,.1)}
+.logo-chip svg{flex:none}
+
+/* real brand logos: monochrome at rest, brand colour on hover */
+.brand-logo{flex:none;height:22px;width:22px;fill:currentColor;color:#b9b9c0;transition:color .3s,transform .3s,filter .3s}
+.brand-logo.wide{width:52px;height:38px;margin:-8px 0}
+.logo-chip:hover .brand-logo,.jcard:hover .brand-logo,.job-card:hover .brand-logo{color:var(--brand,#64d2ff);transform:scale(1.13);filter:drop-shadow(0 0 7px currentColor)}
+.logo-chip.wordmark .wm{flex:none;display:inline-flex;align-items:center;justify-content:center;height:22px;min-width:30px;padding:0 6px;border:1px solid rgba(255,255,255,.28);border-radius:7px;font-size:10.5px;font-weight:800;letter-spacing:.08em;color:#b9b9c0;transition:color .3s,border-color .3s,transform .3s}
+.logo-chip.wordmark:hover .wm{color:var(--brand,#64d2ff);border-color:var(--brand,#64d2ff);transform:scale(1.1)}
+.jcard .word{color:#d8d8de;transition:color .3s}
+.jcard:hover .word{color:var(--brand,#64d2ff)}
+.jcard .brand-logo.jlogo{height:64px;width:120px;margin:-14px auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.job-head h3{display:flex;align-items:center;gap:14px}
+.job-logo{height:44px;width:70px;margin:-12px 0}
+/* NETS/DBS/NTU real logos on ivory plates: grayscale at rest, brand colour on hover */
+.logo-plate{display:flex;align-items:center;justify-content:center;height:58px;max-width:196px;margin:0 auto;padding:8px 16px;background:linear-gradient(180deg,#ffffff,#eceef3);border-radius:15px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06),0 6px 18px rgba(0,0,0,.28);transition:box-shadow .3s,transform .3s}
+.logo-plate .plate-logo{display:block;width:132px;height:auto;max-height:42px;object-fit:contain;filter:grayscale(1);opacity:.72;transition:filter .35s,opacity .35s,transform .35s}
+.logo-plate .plate-logo.ntu{width:118px}
+.jcard:hover .logo-plate{transform:translateY(-2px);box-shadow:inset 0 0 0 1px rgba(0,0,0,.06),0 10px 26px rgba(0,0,0,.4),0 0 22px var(--brand,#64d2ff)}
+.jcard:hover .plate-logo,.job-card:hover .plate-logo{filter:none;opacity:1;transform:scale(1.05)}
+.logo-plate.mini{display:inline-flex;height:38px;max-width:none;margin:-7px 0;padding:5px 11px;border-radius:10px;vertical-align:middle}
+.logo-plate.mini .plate-logo{width:84px;max-height:26px}
+.jcard{display:flex;flex-direction:column}.jcard .brand-logo.jlogo{align-self:center;margin:-3px auto -14px}.jcard .sub{margin-top:auto;padding-top:12px}
+
+
+.carousel{margin-top:56px;position:relative}
+.car-view{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:var(--radius)}
+.car-view::-webkit-scrollbar{display:none}
+.car-track{display:flex;gap:16px}
+.slide{flex:0 0 min(860px,92%);scroll-snap-align:center;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(32px,5vw,56px);position:relative;overflow:hidden;min-height:340px;display:flex;flex-direction:column;justify-content:flex-end}
+.slide .art{position:absolute;inset:0;opacity:.9;pointer-events:none}
+.slide h3{position:relative;font-size:clamp(28px,4.6vw,46px);letter-spacing:-.025em;line-height:1.08;max-width:620px}
+.slide p{position:relative;color:#d8d8de;margin-top:14px;max-width:600px;font-size:16.5px}
+.slide .org{position:relative}
+.slide .tags{position:relative}
+.car-btns{display:flex;gap:10px;justify-content:flex-end;margin-top:18px}
+.car-btn{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--text);font-size:19px;cursor:pointer;transition:background .25s,transform .25s}
+.car-btn:hover{background:rgba(41,151,255,.25);transform:scale(1.07)}
+.car-dots{display:flex;gap:8px;justify-content:center;margin-top:-38px}
+.car-dot{width:9px;height:9px;border-radius:50%;border:none;background:rgba(255,255,255,.25);cursor:pointer;padding:0;transition:all .3s}
+.car-dot[aria-current="true"]{background:var(--cyan);width:28px;border-radius:99px}
+.tilt{transform-style:preserve-3d;will-change:transform}
+.shine{position:relative}
+.shine::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.13),transparent);transform:skewX(-18deg);transition:left .8s var(--ease);pointer-events:none}
+.shine:hover::after{left:130%}
+.timeline .drawline{position:absolute;left:11px;top:8px;width:2px;height:0;background:linear-gradient(var(--cyan),var(--violet));box-shadow:0 0 14px rgba(100,210,255,.65);z-index:0}
+@media(prefers-reduced-motion:reduce){
+  #intro{display:none!important}
+  .hero-el{opacity:1;transform:none}
+  .logo-row{animation:none;flex-wrap:wrap;width:auto}
+  .codewin{animation:none}
+  h2.split .w>span{transform:none}
+}
+@media print{#intro,.logo-rows,.carousel,.journey,.codewin,.brand-logo,.logo-plate{display:none!important}.hero-el{opacity:1;transform:none}}
+
+/* ---------- print résumé ---------- */
+.print-only{display:none}
+@media print{
+  body{background:#fff;color:#111;font-size:11pt}
+  nav,#progress,.hero,.metrics,.marquee,.scroll-hint,#contact,footer,.no-print{display:none!important}
+  section{padding:14px 0}
+  .reveal{opacity:1!important;transform:none!important}
+  .print-only{display:block;padding:0 4px 10px;border-bottom:2px solid #111;margin-bottom:8px}
+  .print-only h1{font-size:26pt;letter-spacing:-.02em}
+  .print-only p{color:#333;font-size:11pt;margin-top:4px}
+  h2{font-size:16pt;color:#111}
+  .kicker{color:#555}
+  .lede,.panel p,.job li,.card p,.edu p{color:#222}
+  .panel,.job-card,.card,.skill,.edu,.metric{background:#fff;border:1px solid #ccc;break-inside:avoid}
+  .job{padding-left:0}
+  .job::before,.timeline::before{display:none}
+  .job ul{grid-template-columns:1fr}
+  .bento,.skill-grid,.edu-grid{display:block}
+  .card,.skill,.edu{margin-bottom:10px}
+  .chip,.tag{border:1px solid #bbb;color:#111;background:#fff}
+  a{color:#111}
+}
+</style>
+<noscript><style>#intro{display:none}.hero-el,.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="logo-python" viewBox="0 0 24 24"><path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/></symbol><symbol id="logo-openjdk" viewBox="0 0 24 24"><path d="M11.915 0 11.7.215C9.515 2.4 7.47 6.39 6.046 10.483c-1.064 1.024-3.633 2.81-3.711 3.551-.093.87 1.746 2.611 1.55 3.235-.198.625-1.304 1.408-1.014 1.939.1.188.823.011 1.277-.491a13.389 13.389 0 0 0-.017 2.14c.076.906.27 1.668.643 2.232.372.563.956.911 1.667.911.397 0 .727-.114 1.024-.264.298-.149.571-.33.91-.5.68-.34 1.634-.666 3.53-.604 1.903.062 2.872.39 3.559.704.687.314 1.15.664 1.925.664.767 0 1.395-.336 1.807-.9.412-.563.631-1.33.72-2.24.06-.623.055-1.32 0-2.066.454.45 1.117.604 1.213.424.29-.53-.816-1.314-1.013-1.937-.198-.624 1.642-2.366 1.549-3.236-.08-.748-2.707-2.568-3.748-3.586C16.428 6.374 14.308 2.394 12.13.215zm.175 6.038a2.95 2.95 0 0 1 2.943 2.942 2.95 2.95 0 0 1-2.943 2.943A2.95 2.95 0 0 1 9.148 8.98a2.95 2.95 0 0 1 2.942-2.942zM8.685 7.983a3.515 3.515 0 0 0-.145.997c0 1.951 1.6 3.55 3.55 3.55 1.95 0 3.55-1.598 3.55-3.55 0-.329-.046-.648-.132-.951.334.095.64.208.915.336a42.699 42.699 0 0 1 2.042 5.829c.678 2.545 1.01 4.92.846 6.607-.082.844-.29 1.51-.606 1.94-.315.431-.713.651-1.315.651-.593 0-.932-.27-1.673-.61-.741-.338-1.825-.694-3.792-.758-1.974-.064-3.073.293-3.821.669-.375.188-.659.373-.911.5s-.466.2-.752.2c-.53 0-.876-.209-1.16-.64-.285-.43-.474-1.101-.545-1.948-.141-1.693.176-4.069.823-6.614a43.155 43.155 0 0 1 1.934-5.783c.348-.167.749-.31 1.192-.425zm-3.382 4.362a.216.216 0 0 1 .13.031c-.166.56-.323 1.116-.463 1.665a33.849 33.849 0 0 0-.547 2.555 3.9 3.9 0 0 0-.2-.39c-.58-1.012-.914-1.642-1.16-2.08.315-.24 1.679-1.755 2.24-1.781zm13.394.01c.562.027 1.926 1.543 2.24 1.783-.246.438-.58 1.068-1.16 2.08a4.428 4.428 0 0 0-.163.309 32.354 32.354 0 0 0-.562-2.49 40.579 40.579 0 0 0-.482-1.652.216.216 0 0 1 .127-.03z"/></symbol><symbol id="logo-react" viewBox="0 0 24 24"><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z"/></symbol><symbol id="logo-typescript" viewBox="0 0 24 24"><path d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z"/></symbol><symbol id="logo-amazonaws" viewBox="0 0 24 24"><path d="M6.763 10.036c0 .296.032.535.088.71.064.176.144.368.256.576.04.063.056.127.056.183 0 .08-.048.16-.152.24l-.503.335a.383.383 0 0 1-.208.072c-.08 0-.16-.04-.239-.112a2.47 2.47 0 0 1-.287-.375 6.18 6.18 0 0 1-.248-.471c-.622.734-1.405 1.101-2.347 1.101-.67 0-1.205-.191-1.596-.574-.391-.384-.59-.894-.59-1.533 0-.678.239-1.23.726-1.644.487-.415 1.133-.623 1.955-.623.272 0 .551.024.846.064.296.04.6.104.918.176v-.583c0-.607-.127-1.03-.375-1.277-.255-.248-.686-.367-1.3-.367-.28 0-.568.031-.863.103-.295.072-.583.16-.862.272a2.287 2.287 0 0 1-.28.104.488.488 0 0 1-.127.023c-.112 0-.168-.08-.168-.247v-.391c0-.128.016-.224.056-.28a.597.597 0 0 1 .224-.167c.279-.144.614-.264 1.005-.36a4.84 4.84 0 0 1 1.246-.151c.95 0 1.644.216 2.091.647.439.43.662 1.085.662 1.963v2.586zm-3.24 1.214c.263 0 .534-.048.822-.144.287-.096.543-.271.758-.51.128-.152.224-.32.272-.512.047-.191.08-.423.08-.694v-.335a6.66 6.66 0 0 0-.735-.136 6.02 6.02 0 0 0-.75-.048c-.535 0-.926.104-1.19.32-.263.215-.39.518-.39.917 0 .375.095.655.295.846.191.2.47.296.838.296zm6.41.862c-.144 0-.24-.024-.304-.08-.064-.048-.12-.16-.168-.311L7.586 5.55a1.398 1.398 0 0 1-.072-.32c0-.128.064-.2.191-.2h.783c.151 0 .255.025.31.08.065.048.113.16.16.312l1.342 5.284 1.245-5.284c.04-.16.088-.264.151-.312a.549.549 0 0 1 .32-.08h.638c.152 0 .256.025.32.08.063.048.12.16.151.312l1.261 5.348 1.381-5.348c.048-.16.104-.264.16-.312a.52.52 0 0 1 .311-.08h.743c.127 0 .2.065.2.2 0 .04-.009.08-.017.128a1.137 1.137 0 0 1-.056.2l-1.923 6.17c-.048.16-.104.263-.168.311a.51.51 0 0 1-.303.08h-.687c-.151 0-.255-.024-.32-.08-.063-.056-.119-.16-.15-.32l-1.238-5.148-1.23 5.14c-.04.16-.087.264-.15.32-.065.056-.177.08-.32.08zm10.256.215c-.415 0-.83-.048-1.229-.143-.399-.096-.71-.2-.918-.32-.128-.071-.215-.151-.247-.223a.563.563 0 0 1-.048-.224v-.407c0-.167.064-.247.183-.247.048 0 .096.008.144.024.048.016.12.048.2.08.271.12.566.215.878.279.319.064.63.096.95.096.502 0 .894-.088 1.165-.264a.86.86 0 0 0 .415-.758.777.777 0 0 0-.215-.559c-.144-.151-.416-.287-.807-.415l-1.157-.36c-.583-.183-1.014-.454-1.277-.813a1.902 1.902 0 0 1-.4-1.158c0-.335.073-.63.216-.886.144-.255.335-.479.575-.654.24-.184.51-.32.83-.415.32-.096.655-.136 1.006-.136.175 0 .359.008.535.032.183.024.35.056.518.088.16.04.312.08.455.127.144.048.256.096.336.144a.69.69 0 0 1 .24.2.43.43 0 0 1 .071.263v.375c0 .168-.064.256-.184.256a.83.83 0 0 1-.303-.096 3.652 3.652 0 0 0-1.532-.311c-.455 0-.815.071-1.062.223-.248.152-.375.383-.375.71 0 .224.08.416.24.567.159.152.454.304.877.44l1.134.358c.574.184.99.44 1.237.767.247.327.367.702.367 1.117 0 .343-.072.655-.207.926-.144.272-.336.511-.583.703-.248.2-.543.343-.886.447-.36.111-.734.167-1.142.167zM21.698 16.207c-2.626 1.94-6.442 2.969-9.722 2.969-4.598 0-8.74-1.7-11.87-4.526-.247-.223-.024-.527.272-.351 3.384 1.963 7.559 3.153 11.877 3.153 2.914 0 6.114-.607 9.06-1.852.439-.2.814.287.383.607zM22.792 14.961c-.336-.43-2.22-.207-3.074-.103-.255.032-.295-.192-.063-.36 1.5-1.053 3.967-.75 4.254-.399.287.36-.08 2.826-1.485 4.007-.215.184-.423.088-.327-.151.32-.79 1.03-2.57.695-2.994z"/></symbol><symbol id="logo-microsoftazure" viewBox="0 0 24 24"><path d="M22.379 23.343a1.62 1.62 0 0 0 1.536-2.14v.002L17.35 1.76A1.62 1.62 0 0 0 15.816.657H8.184A1.62 1.62 0 0 0 6.65 1.76L.086 21.204a1.62 1.62 0 0 0 1.536 2.139h4.741a1.62 1.62 0 0 0 1.535-1.103l.977-2.892 4.947 3.675c.28.208.618.32.966.32m-3.084-12.531 3.624 10.739a.54.54 0 0 1-.51.713v-.001h-.03a.54.54 0 0 1-.322-.106l-9.287-6.9h4.853m6.313 7.006c.116-.326.13-.694.007-1.058L9.79 1.76a1.722 1.722 0 0 0-.007-.02h6.034a.54.54 0 0 1 .512.366l6.562 19.445a.54.54 0 0 1-.338.684"/></symbol><symbol id="logo-googlecloud" viewBox="0 0 24 24"><path d="M12.19 2.38a9.344 9.344 0 0 0-9.234 6.893c.053-.02-.055.013 0 0-3.875 2.551-3.922 8.11-.247 10.941l.006-.007-.007.03a6.717 6.717 0 0 0 4.077 1.356h5.173l.03.03h5.192c6.687.053 9.376-8.605 3.835-12.35a9.365 9.365 0 0 0-2.821-4.552l-.043.043.006-.05A9.344 9.344 0 0 0 12.19 2.38zm-.358 4.146c1.244-.04 2.518.368 3.486 1.15a5.186 5.186 0 0 1 1.862 4.078v.518c3.53-.07 3.53 5.262 0 5.193h-5.193l-.008.009v-.04H6.785a2.59 2.59 0 0 1-1.067-.23h.001a2.597 2.597 0 1 1 3.437-3.437l3.013-3.012A6.747 6.747 0 0 0 8.11 8.24c.018-.01.04-.026.054-.023a5.186 5.186 0 0 1 3.67-1.69z"/></symbol><symbol id="logo-docker" viewBox="0 0 24 24"><path d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z"/></symbol><symbol id="logo-jenkins" viewBox="0 0 24 24"><path d="M2.872 24h-.975a3.866 3.866 0 01-.07-.197c-.215-.666-.594-1.49-.692-2.154-.146-.984.78-1.039 1.374-1.465.915-.66 1.635-1.025 2.627-1.62.295-.179 1.182-.624 1.281-.829.201-.408-.345-.982-.49-1.3-.225-.507-.345-.937-.376-1.435-.824-.13-1.455-.627-1.844-1.185-.63-.925-1.066-2.635-.525-3.936.045-.103.254-.305.285-.463.06-.308-.105-.72-.12-1.048-.06-1.692.284-3.15 1.425-3.66.463-1.84 2.113-2.453 3.673-3.367.58-.342 1.224-.562 1.89-.807 2.372-.877 6.027-.712 7.994.783.836.633 2.176 1.97 2.656 2.939 1.262 2.555 1.17 6.825.287 9.934-.12.421-.29 1.032-.533 1.533-.168.35-.689 1.05-.625 1.36.064.314 1.19 1.17 1.432 1.395.434.422 1.26.975 1.324 1.5.07.557-.248 1.336-.41 1.875-.217.721-.436 1.441-.654 2.131H2.87zm11.104-3.54c-.545-.3-1.361-.622-2.065-.757-.87-.164-.78 1.188-.75 1.994.03.643.36 1.316.51 1.744.076.197.09.41.256.449.3.068 1.29-.326 1.575-.479.6-.328 1.064-.844 1.574-1.189.016-.17.016-.34.03-.508a2.648 2.648 0 00-1.095-.277c.314-.15.75-.15 1.035-.332l.016-.193c-.496-.03-.69-.254-1.021-.436zm7.454 2.935a17.78 17.78 0 00.465-1.752c.06-.287.215-.918.178-1.176-.059-.459-.684-.799-1.004-1.086-.584-.525-.95-.975-1.56-1.469-.249.375-.78.615-.983.914 1.447-.689 1.71 2.625 1.141 3.69.09.329.391.45.514.735l-.086.166h1.29c.013 0 .03 0 .044.014zm-6.634-.012c-.05-.074-.1-.135-.15-.209l-.301.195h.45zm2.77 0c.008-.209.018-.404.03-.598-.53.029-.825-.48-1.196-.527-.324-.045-.6.361-1.02.195-.095.105-.183.227-.284.316.154.18.295.375.424.584h.815c.014-.164.135-.285.3-.285.165 0 .284.121.284.27h.66zm2.116 0c-.314-.479-.947-.898-1.68-.555l-.03.541h1.71zm-8.51 0l-.104-.344c-.225-.72-.36-1.26-.405-1.68-.914-.436-1.875-.87-2.654-1.426-.15-.105-1.109-1.35-1.23-1.305-1.739.676-3.359 1.86-4.814 2.984.256.557.48 1.141.69 1.74h8.505zm8.265-2.113c-.029-.512-.164-1.56-.48-1.74-.66-.39-1.846.78-2.34.943.045.15.135.271.15.48.285-.074.645-.029.898.092-.299.03-.629.03-.824.164-.074.195.016.48-.029.764.69.197 1.5.303 2.385.332.164-.227.225-.645.211-1.082zm-4.08-.36c-.044.375.046.51.12.943 1.26.391 1.034-1.74-.135-.959zM8.76 19.5c-.45.457 1.27 1.082 1.814 1.115 0-.29.165-.564.135-.77-.65-.118-1.502-.042-1.945-.347zm5.565.215c0 .043-.061.03-.068.064.58.451 1.014.545 1.802.51.354-.262.67-.563 1.043-.807-.855.074-1.931.607-2.774.23zm3.42-17.726c-1.606-.906-4.35-1.591-6.076-.731-1.38.692-3.27 1.84-3.899 3.292.6 1.402-.166 2.686-.226 4.109-.018.757.36 1.42.391 2.242-.2.338-.825.38-1.26.356-.146-.729-.4-1.549-1.155-1.63-1.064-.116-1.845.764-1.89 1.683-.06 1.08.833 2.864 2.085 2.745.488-.046.608-.54 1.139-.54.285.57-.445.75-.523 1.154-.016.105.06.511.104.705.233.944.744 2.16 1.245 2.88.635.9 1.884 1.051 3.229 1.141.24-.525 1.125-.48 1.706-.346-.691-.27-1.336-.945-1.875-1.529-.615-.676-1.23-1.41-1.261-2.28 1.155 1.604 2.1 3 4.2 3.704 1.59.525 3.45-.254 4.664-1.109.51-.359.811-.93 1.17-1.439 1.35-1.936 1.98-4.71 1.846-7.394-.06-1.111-.06-2.221-.436-2.955-.389-.781-1.695-1.471-2.475-.781-.15-.764.63-1.23 1.545-.96-.66-.854-1.336-1.858-2.266-2.384zM13.58 14.896c.615 1.544 2.724 1.363 4.505 1.323-.084.194-.256.435-.465.515-.57.232-2.145.408-2.937-.012-.506-.27-.824-.873-1.102-1.227-.137-.172-.795-.608-.012-.609zm.164-.87c.893.464 2.52.517 3.731.48.066.267.066.593.068.913-1.55.08-3.386-.304-3.794-1.395h-.005zm6.675-.586c-.473.9-1.145 1.897-2.539 1.928-.023-.284-.045-.735 0-.904 1.064-.103 1.727-.646 2.543-1.017zm-.649-.667c-1.02.66-2.154 1.375-3.824 1.21-.351-.31-.485-1-.14-1.458.181.313.06.885.57.97.944.165 2.038-.579 2.73-.84.42-.713-.046-.976-.42-1.433-.782-.93-1.83-2.1-1.802-3.51.314-.224.346.346.391.45.404.96 1.424 2.175 2.174 3 .18.21.48.39.51.524.092.39-.254.854-.209 1.11zm-13.439-.675c-.314-.184-.393-.99-.768-1.01-.535-.03-.438 1.05-.436 1.68-.37-.33-.435-1.365-.164-1.89-.308-.15-.445.164-.618.284.22-1.59 2.34-.734 1.99.96zM4.713 5.995c-.685.756-.54 2.174-.459 3.188 1.244-.785 2.898.06 2.883 1.394.595-.016.223-.744.115-1.215-.353-1.528.592-3.187.041-4.59-1.064.084-1.939.52-2.578 1.215zm9.12 1.113c.307.562.404 1.148.84 1.57.195.19.574.424.387.95-.045.121-.365.391-.551.45-.674.195-2.254.03-1.721-.81.563.015 1.314.36 1.732-.045-.314-.524-.885-1.53-.674-2.13zm6.198-.013h.068c.33.668.6 1.375 1.004 1.965-.27.628-2.053 1.19-2.023.057.39-.17 1.05-.035 1.395-.25-.193-.556-.48-1.006-.434-1.771zm-6.927-1.617c-1.422-.33-2.131.592-2.56 1.553-.384-.094-.231-.615-.135-.883.255-.701 1.28-1.633 2.119-1.506.359.057.848.386.576.834zM9.642 1.593c-1.56.44-3.56 1.574-4.2 2.974.495-.07.84-.321 1.33-.351.186-.016.428.074.641.015.424-.104.78-1.065 1.102-1.41.31-.345.685-.496.94-.81.167-.09.409-.074.42-.33-.073-.075-.15-.135-.232-.105v.017z"/></symbol><symbol id="logo-elasticstack" viewBox="0 0 24 24"><path d="M1.875 0C.839 0 0 .84 0 1.875v4.792h24V1.875C24 .839 23.16 0 22.125 0zM0 8.889v6.222h24V8.89zm0 8.444v4.792C0 23.161.84 24 1.875 24h9v-6.667zm13.125 0V24h9C23.161 24 24 23.16 24 22.125v-4.792z"/></symbol><symbol id="logo-trendmicro" viewBox="0 0 24 24"><path d="M12 0C5.38 0 0 5.37 0 12C0 14.45 .734 16.72 2 18.62C1.5 17.45 1.58 15.94 2.19 14.29L2.2 14.25L2.25 14.12L2.3 14L2.32 13.95C2.54 13.4 2.82 12.83 3.16 12.26C3.21 12.16 3.25 12.07 3.3 12L1.86 12L2.21 11.21C3.4 10.88 5.38 10.22 7.27 8.39L7.32 8.39H8.32L7.03 11.14L9.1 11.14L8.72 11.96L6.66 11.96S5.69 13.9 5.36 15.28C5.11 16.82 5.36 18 6.74 18.41C7.59 18.67 8.66 18.61 9.81 18.29C12.5 17.45 15.34 15.62 17.43 13.18C20.87 9.19 20.94 5.1 17.58 4.05C15.43 3.38 12.39 4.13 9.58 5.8C13.08 3.54 16.94 2.5 19.59 3.31C20.09 3.46 20.53 3.68 20.89 3.94A11.97 11.97 0 0 0 12 0M22.17 5.63C23 7.81 21.97 11.07 19.2 14.29C15.04 19.13 8.47 22.05 4.5 20.83A4.46 4.46 0 0 1 3.24 20.21A11.96 11.96 0 0 0 12 24C18.63 24 24 18.63 24 12C24 9.66 23.33 7.5 22.17 5.63Z"/></symbol><symbol id="logo-owasp" viewBox="0 0 24 24"><path d="M15.897 20.503c-.384 0-1.782-2.489-1.97-3.198-.393-1.486-.308-2.114-.285-2.314.072-.613.667-.92.703-1.748.01-.256.14-1.535.243-2.534a1.723 1.723 0 0 1-.733-.343c.676.908-.32 1.995-1.767 3.443-1.536 1.536-4.945 2.961-4.945 2.961s1.425-3.41 2.961-4.945c1.13-1.129 2.04-1.983 2.816-1.983.22 0 .427.067.627.216a1.722 1.722 0 0 1-.343-.733c-.999.103-2.278.232-2.534.244-.829.036-1.135.63-1.747.702-.07.008-.194.024-.388.024-.36 0-.963-.054-1.926-.31-.772-.203-3.648-1.84-3.14-2.045.26-.105 1.087-.176 2.175-.176 1.047 0 2.337.066 3.596.23 1.57.205 3.01.463 3.992.656.016-.053.035-.104.058-.154l-1.004-.48s-.8-.92-.715-.984a.02.02 0 0 1 .012-.003c.126 0 .767.733.829.816l.605.202-.284-.249s-.388-1.438-.287-1.472h.004c.106 0 .459 1.25.489 1.34.07.06.303.152.596.32l-.308-.79s.14-1.305.243-1.305h.003c.105.021-.02 1.089-.047 1.221l.51.783a1.31 1.31 0 0 1 .463-.082c.184 0 .374.036.558.107-.236-.502-.218-1.025.095-1.338a.84.84 0 0 1 .353-.209.462.462 0 0 1 .457-.383c.127 0 .254.05.352.148a.497.497 0 0 1 .147.335c.151-.311.329-.73.317-.867-.03-.307-.386-.852-.39-.857a.076.076 0 0 1 .064-.119c.025 0 .05.012.064.035.016.023.381.582.414.927.018.198-.21.696-.333.95a2.227 2.227 0 0 1 .873.874c.245-.12.715-.334.927-.334l.024.001c.345.033.904.399.927.414a.076.076 0 0 1-.084.128c-.005-.004-.55-.36-.857-.39h-.015c-.15 0-.552.171-.852.317.12.004.242.053.335.147a.482.482 0 0 1 .012.681.459.459 0 0 1-.247.128.845.845 0 0 1-.21.354.924.924 0 0 1-.67.255c-.212 0-.441-.055-.667-.16.132.343.142.708.025 1.02l.783.51c.095-.019.666-.088.993-.088.13 0 .222.011.228.04.02.106-1.305.247-1.305.247l-.79-.308c.168.293.26.527.32.596.091.03 1.374.392 1.34.493-.004.012-.026.017-.063.017-.283 0-1.41-.304-1.41-.304l-.248-.284.202.605c.087.065.876.755.813.841-.004.005-.009.007-.016.007-.139 0-.967-.722-.967-.722l-.481-1.004a1.18 1.18 0 0 1-.154.058c.193.982.451 2.422.656 3.992.335 2.569.26 5.261.054 5.77-.016.041-.042.06-.076.06M12 24C5.373 24 0 18.627 0 12S5.373 0 12 0s12 5.373 12 12-5.373 12-12 12m0-22.153C6.393 1.847 1.847 6.393 1.847 12S6.393 22.153 12 22.153 22.153 17.607 22.153 12 17.607 1.847 12 1.847Z"/></symbol><symbol id="logo-powershell" viewBox="0 0 24 24"><path d="M23.181 2.974c.568 0 .923.463.792 1.035l-3.659 15.982c-.13.572-.697 1.035-1.265 1.035H.819c-.568 0-.923-.463-.792-1.035L3.686 4.009c.13-.572.697-1.035 1.265-1.035zm-8.375 9.346c.251-.394.227-.905-.09-1.243L9.122 5.125c-.38-.404-1.037-.407-1.466-.003-.429.402-.468 1.056-.088 1.46l4.662 4.96v.11l-7.42 5.374c-.45.327-.533.977-.187 1.453.346.476.991.597 1.44.27l8.229-5.91c.28-.196.438-.365.514-.52zm-2.796 4.399a.928.928 0 00-.934.923c0 .51.418.923.934.923h4.433a.928.928 0 00.934-.923.928.928 0 00-.934-.923z"/></symbol><symbol id="logo-gnubash" viewBox="0 0 24 24"><path d="M21.038,4.9l-7.577-4.498C13.009,0.134,12.505,0,12,0c-0.505,0-1.009,0.134-1.462,0.403L2.961,4.9 C2.057,5.437,1.5,6.429,1.5,7.503v8.995c0,1.073,0.557,2.066,1.462,2.603l7.577,4.497C10.991,23.866,11.495,24,12,24 c0.505,0,1.009-0.134,1.461-0.402l7.577-4.497c0.904-0.537,1.462-1.529,1.462-2.603V7.503C22.5,6.429,21.943,5.437,21.038,4.9z M15.17,18.946l0.013,0.646c0.001,0.078-0.05,0.167-0.111,0.198l-0.383,0.22c-0.061,0.031-0.111-0.007-0.112-0.085L14.57,19.29 c-0.328,0.136-0.66,0.169-0.872,0.084c-0.04-0.016-0.057-0.075-0.041-0.142l0.139-0.584c0.011-0.046,0.036-0.092,0.069-0.121 c0.012-0.011,0.024-0.02,0.036-0.026c0.022-0.011,0.043-0.014,0.062-0.006c0.229,0.077,0.521,0.041,0.802-0.101 c0.357-0.181,0.596-0.545,0.592-0.907c-0.003-0.328-0.181-0.465-0.613-0.468c-0.55,0.001-1.064-0.107-1.072-0.917 c-0.007-0.667,0.34-1.361,0.889-1.8l-0.007-0.652c-0.001-0.08,0.048-0.168,0.111-0.2l0.37-0.236 c0.061-0.031,0.111,0.007,0.112,0.087l0.006,0.653c0.273-0.109,0.511-0.138,0.726-0.088c0.047,0.012,0.067,0.076,0.048,0.151 l-0.144,0.578c-0.011,0.044-0.036,0.088-0.065,0.116c-0.012,0.012-0.025,0.021-0.038,0.028c-0.019,0.01-0.038,0.013-0.057,0.009 c-0.098-0.022-0.332-0.073-0.699,0.113c-0.385,0.195-0.52,0.53-0.517,0.778c0.003,0.297,0.155,0.387,0.681,0.396 c0.7,0.012,1.003,0.318,1.01,1.023C16.105,17.747,15.736,18.491,15.17,18.946z M19.143,17.859c0,0.06-0.008,0.116-0.058,0.145 l-1.916,1.164c-0.05,0.029-0.09,0.004-0.09-0.056v-0.494c0-0.06,0.037-0.093,0.087-0.122l1.887-1.129 c0.05-0.029,0.09-0.004,0.09,0.056V17.859z M20.459,6.797l-7.168,4.427c-0.894,0.523-1.553,1.109-1.553,2.187v8.833 c0,0.645,0.26,1.063,0.66,1.184c-0.131,0.023-0.264,0.039-0.398,0.039c-0.42,0-0.833-0.114-1.197-0.33L3.226,18.64 c-0.741-0.44-1.201-1.261-1.201-2.142V7.503c0-0.881,0.46-1.702,1.201-2.142l7.577-4.498c0.363-0.216,0.777-0.33,1.197-0.33 c0.419,0,0.833,0.114,1.197,0.33l7.577,4.498c0.624,0.371,1.046,1.013,1.164,1.732C21.686,6.557,21.12,6.411,20.459,6.797z"/></symbol><symbol id="logo-ibm" viewBox="0 0 24 24"><path d="M23.544 15.993c.038 0 .06-.017.06-.053v-.036c0-.035-.022-.052-.06-.052h-.09v.14zm-.09.262h-.121v-.498h.225c.112 0 .169.066.169.157 0 .079-.036.129-.09.15l.111.19h-.133l-.092-.17h-.07zm.434-.222v-.062c0-.2-.157-.357-.363-.357a.355.355 0 00-.363.357v.062c0 .2.156.358.363.358a.355.355 0 00.363-.358zm-.838-.03c0-.28.212-.492.475-.492.264 0 .475.213.475.491 0 .279-.211.491-.475.491a.477.477 0 01-.475-.49zM16.21 8.13l-.216-.624h-3.56v.624zm.413 1.19l-.216-.623h-3.973v.624zm2.65 7.147h3.107v-.624h-3.108zm0-1.192h3.107v-.623h-3.108zm0-1.19h1.864v-.624h-1.865zm0-1.191h1.864v-.624h-1.865zm0-1.191h1.864v-.624h-3.555l-.175.504-.175-.504h-3.555v.624h1.865v-.574l.2.574h3.33l.2-.574zm1.864-1.815h-3.142l-.217.624h3.359zm-7.46 3.006h1.865v-.624h-1.865zm0 1.19h1.865v-.623h-1.865zm-1.243 1.191h3.108v-.623h-3.108zm0 1.192h3.108v-.624h-3.108zm6.386-8.961l-.216.624h3.776v-.624zm-.629 1.815h4.19v-.624h-3.974zm-4.514 1.19h3.359l-.216-.623h-3.143zm2.482 2.383h2.496l.218-.624h-2.932zm.417 1.19h1.662l.218-.623h-2.098zm.416 1.191h.83l.218-.623h-1.266zm.414 1.192l.217-.624h-.432zm-12.433-.006l4.578.006c.622 0 1.18-.237 1.602-.624h-6.18zm4.86-3v.624h2.092c0-.216-.03-.425-.083-.624zm-3.616.624h1.865v-.624H6.217zm3.617-3.573h2.008c.053-.199.083-.408.083-.624H9.834zm-3.617 0h1.865v-.624H6.217zM9.55 7.507H4.973v.624h6.18a2.36 2.36 0 00-1.602-.624zm2.056 1.191H4.973v.624h6.884a2.382 2.382 0 00-.25-.624zm-5.39 2.382v.624h4.87c.207-.176.382-.387.519-.624zm4.87 1.191h-4.87v.624h5.389a2.39 2.39 0 00-.519-.624zm-6.114 3.006h6.634c.11-.193.196-.402.25-.624H4.973zM0 8.13h4.352v-.624H0zm0 1.191h4.352v-.624H0zm1.243 1.191h1.865v-.624H1.243zm0 1.191h1.865v-.624H1.243zm0 1.19h1.865v-.623H1.243zm0 1.192h1.865v-.624H1.243zM0 15.276h4.352v-.623H0zm0 1.192h4.352v-.624H0Z"/></symbol><symbol id="logo-nets" viewBox="0 0 92 23"><path d="M83.9434 8.86326H71.5863C70.3417 8.86326 69.3213 7.92919 69.3213 6.7668C69.3213 5.6044 70.3305 4.67034 71.5863 4.67034L81.9026 4.68072C84.4144 4.68072 85.5581 5.23078 85.7151 6.92248C85.7824 7.59708 86.3094 8.14714 87.0495 8.14714H89.337C90.0771 8.14714 90.6714 7.59708 90.6714 6.92248C90.6714 3.34189 88.7315 0 82.0932 0L39.6396 0.0103785V4.67034H50.7184V21.2967C50.7184 22.0025 51.3351 22.5629 52.0864 22.5629H54.8897C55.6522 22.5629 56.2578 21.9921 56.2578 21.2967V4.67034H64.6565C64.4098 5.35532 64.2753 6.08182 64.2641 6.83945V6.84983V6.86021C64.2641 11.0739 67.3477 13.4921 74.3785 13.4921H83.9098C85.289 13.4921 86.3318 14.4573 86.3318 15.7338C86.3318 17.0208 85.1544 17.9341 83.8425 17.9341L73.2123 17.9237C70.7005 17.9237 69.5119 17.3321 69.3549 15.6301C69.2876 14.9555 68.7606 14.4054 68.0205 14.4054H65.733C64.9929 14.4054 64.3986 14.9555 64.3986 15.6301C64.3986 19.2107 66.3385 22.5525 72.9768 22.5525L83.921 22.5629C88.0363 22.5629 91.3778 19.4909 91.3778 15.7131C91.4003 11.9353 88.0587 8.86326 83.9434 8.86326Z" fill="#EA0029"/><path d="M40.9178 0.0126953H22.6738V4.67265H40.9178C41.6915 4.67265 42.3195 4.09146 42.3195 3.37534V1.31001C42.3195 0.593893 41.6915 0.0126953 40.9178 0.0126953Z" fill="#003DA6"/><path d="M40.9174 8.95703H22.6733V13.617H40.9174C41.6911 13.617 42.3191 13.0358 42.3191 12.3197V10.2543C42.3191 9.53823 41.6911 8.95703 40.9174 8.95703Z" fill="#003DA6"/><path d="M40.9174 17.9023H22.6733V22.5623H40.9174C41.6911 22.5623 42.3191 21.9811 42.3191 21.265V19.1997C42.3191 18.4835 41.6911 17.9023 40.9174 17.9023Z" fill="#003DA6"/><path d="M20.711 0.0117188C19.9485 0.0117188 19.343 0.582538 19.343 1.2779V15.3097L7.05317 0.509888C6.79526 0.198532 6.39159 0.0117188 5.96548 0.0117188H1.36802C0.616732 0.0117188 0 0.582538 0 1.2779V21.2981C0 22.0038 0.616732 22.5643 1.36802 22.5643H3.65554C4.41804 22.5643 5.02356 21.9934 5.02356 21.2981V5.61612L18.401 21.734C18.7038 22.0972 19.1523 22.5643 19.87 22.5643H22.9873C23.7498 22.5643 24.3553 21.9934 24.3553 21.2981V4.67168V1.2779C24.3553 0.582538 23.7498 0.0117188 22.9873 0.0117188H20.711Z" fill="#EA0029"/></symbol><symbol id="logo-dbs" viewBox="0 0 94 28"><g fill-rule="evenodd"><path d="m4.45698 22.731h17.88336v-18.064h-17.88336z" fill="#fff"/><path d="m21.75624 22.164-6.48945-5.497s-.87912-.867-1.86516-.867c-.99594 0-1.87506.867-1.87506.867l-6.48747 5.497-.02079-.019 5.44302-6.555s.85635-.885.85635-1.893c0-.998-.85635-1.884-.85635-1.884l-5.44302-6.56.02079-.023 6.48747 5.503s.87912.869 1.87506.869c.98604 0 1.86516-.869 1.86516-.869l6.48945-5.503.02673.029-5.45391 6.554s-.85041.886-.85041 1.884c0 1.008.85041 1.893.85041 1.893l5.45391 6.553zm3.03633-8.467v-.002c0-1.777.07128-3.37 1.3761-6.168.37719-.814 1.21176-2-.01782-3.384-.99891-1.006-2.13345-.841-2.89773-.396.43956-.772.60291-1.923-.39501-2.933-1.36917-1.238-2.54727-.397-3.34917-.014-2.77299 1.321-4.34214 1.394-6.10731 1.394-1.7721 0-3.34323-.073-6.11028-1.394-.80586-.383-1.98891-1.224-3.35412.014-.99792 1.01-.82962 2.161-.39006 2.933-.76626-.447-1.90278-.61-2.90268.396-1.22859 1.384-.39006 2.57-.0198 3.384 1.31274 2.798 1.38501 4.391 1.38501 6.17 0 1.784-.07227 3.381-1.38501 6.177-.37026.808-1.20879 2.002.0198 3.385.9999 1.003 2.13642.837 2.90268.397-.43956.774-.60786 1.922.39006 2.922 1.36521 1.247 2.54826.404 3.35412.021 2.76903-1.32 4.33818-1.39 6.11028-1.39 1.76517 0 3.33432.07 6.10632 1.39.80289.383 1.98099 1.226 3.35016-.021.99792-1 .83061-2.148.39303-2.922.76626.44 1.9008.612 2.89971-.397 1.22958-1.383.39501-2.577.01782-3.385-1.30482-2.8-1.3761-4.393-1.3761-6.177z" fill="#f33"/><path d="m45.96471 24.186c2.22453-.805 4.97772-4.639 4.52133-10.677-.43956-5.841-2.64429-10.43-8.51499-10.861 0 0-1.11177-.081-2.04336-.085-.99891-.007-1.21275-.041-1.287 1.037-.12771 2.017-.16434 17.726-.03663 19.993.01485.311.04851 1.057 1.32957 1.188 2.34234.229 4.27977.045 6.03108-.595zm-2.27106-22.533c4.96782-.023 11.50479 3.417 11.47905 12.011-.01683 7.475-5.36085 12.079-10.296 12.079l-12.53241.003.01584-.267c.70488-.127 1.49688-.571 1.62855-1.045.41481-1.801.32076-18.279.0693-20.993-.0792-.849-.7425-1.396-1.54737-1.53l-.02475-.258s10.09503.006 11.20779 0zm27.47745 18.185c.099-5.177-3.65805-6.55-7.54875-6.765-.08118-.006-.05049-.2.0099-.21 1.26423-.051 6.29046-.639 6.08652-5.489-.20394-4.726-3.75309-4.832-5.05098-4.852-1.0593-.014-1.28997-.014-1.73745.008-.75339.033-.94149.089-.93753.915 0 .105-.16533 8.514-.26433 14.426-.04653 3.213-.0594 5.687-.0594 5.687.01881.589-.05346 1.186 1.38204 1.254 1.48203.073 3.39273.135 4.73022-.152 1.22463-.264 3.3066-1.17 3.38976-4.822zm-1.53747-6.96c5.84397 1.463 6.19641 5.724 6.11523 6.922-.2673 5.335-4.74606 5.946-6.54984 5.946h-13.78674l.01584-.269c1.00188-.139 1.75329-.693 1.75329-2.471l.08118-18.373c.02277-1.992-.49599-2.601-1.58796-2.731l-.02475-.249h10.4247c1.91367 0 7.67646-.384 8.1675 4.967.39006 4.282-4.26789 6.071-4.60845 6.258zm22.47993-11.152.23661-.002.08118 4.293-.26037-.002c-.41877-1.748-2.08197-3.396-5.41728-3.568-3.93921-.209-5.64201 2.162-5.66775 4.406-.02277 2.982 2.28096 3.598 5.69349 4.439 1.60776.397 7.56558 1.182 7.0884 7.944-.33066 4.723-4.36788 6.969-10.08414 6.791 0 0-2.37501-.08-5.6925-1.009-.6138-.176-.77715.033-1.02366.49l-.27126.014.00891-4.629.26235.013c.13068.469.16731 1.342 1.00881 2.082.61281.546 2.05326 1.894 5.21235 1.929 3.10068.042 5.67072-1.28 6.01524-4.794.09405-.945-.00495-3.108-2.09583-4.094-1.63548-.772-6.17661-1.281-8.37738-3.23 0 0-2.61063-1.837-2.19879-5.266.57816-4.846 4.58271-6.058 8.18037-6.132 0 0 3.21849-.032 5.78259.637 0 0 .62766.172 1.14741-.028.21087-.071.30987-.204.37125-.284z" fill="#000"/></g></symbol></defs></svg>
+<div id="intro" role="dialog" aria-label="Intro animation">
+  <div class="panel-l" aria-hidden="true"></div><div class="panel-r" aria-hidden="true"></div>
+  <div class="intro-in">
+    <svg class="intro-shield" width="86" height="86" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z" stroke="#64d2ff" stroke-width="1.1" stroke-linejoin="round"/><path class="tick" d="M8.5 12l2.4 2.4L15.6 9.6" stroke="#30d158" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="intro-name" id="introName" aria-label="Sujith Kumar Navva"></div>
+    <div class="intro-term" id="introTerm" aria-hidden="true"></div>
+    <button class="intro-skip" id="introSkip" type="button">Skip intro</button>
+  </div>
+</div>
+<div id="progress" aria-hidden="true"></div>
+
+<nav aria-label="Primary">
+  <div class="nav-in">
+    <a class="logo" href="#top" aria-label="Sujith Kumar Navva — home">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z" stroke="#64d2ff" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 12l2.4 2.4L15.6 9.6" stroke="#30d158" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Sujith&nbsp;Navva
+    </a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="orb orb1" aria-hidden="true"></div>
+  <div class="orb orb2" aria-hidden="true"></div>
+  <div class="orb orb3" aria-hidden="true"></div>
+  <svg class="radar" viewBox="0 0 600 600" fill="none" aria-hidden="true">
+    <circle cx="300" cy="300" r="120" stroke="rgba(100,210,255,.16)"/>
+    <circle cx="300" cy="300" r="200" stroke="rgba(100,210,255,.11)"/>
+    <circle cx="300" cy="300" r="280" stroke="rgba(100,210,255,.07)"/>
+    <line x1="300" y1="20" x2="300" y2="580" stroke="rgba(255,255,255,.05)"/>
+    <line x1="20" y1="300" x2="580" y2="300" stroke="rgba(255,255,255,.05)"/>
+    <g class="sweep"><path d="M300 300 L300 20 A280 280 0 0 1 498 102 Z" fill="rgba(48,209,88,.07)"/></g>
+    <circle cx="408" cy="196" r="4" fill="#30d158"/>
+    <circle cx="196" cy="392" r="3" fill="#64d2ff"/>
+    <circle cx="452" cy="428" r="3" fill="#bf5af2"/>
+  </svg>
+  <div class="hero-in">
+    <p class="eyebrow hero-el" style="--i:0"><span class="pulse" aria-hidden="true"></span>Cybersecurity Remediation Engineer · IBM · Singapore</p>
+    <h1 class="hero-el" style="--i:1">Securing<br>systems<br><span class="grad-anim">at scale.</span></h1>
+    <p class="hero-name hero-el" style="--i:2">Sujith Kumar Navva</p>
+    <p class="hero-sub hero-el" style="--i:3"><strong>Cybersecurity Engineer</strong> with 4+ years across security engineering, cloud &amp; application security, threat detection and security operations — protecting regulated banking and payment infrastructure.</p>
+    <div class="hero-btns hero-el" style="--i:4">
+      <a class="btn btn-primary magnetic shine" href="#projects">Explore my work</a>
+      <button class="btn btn-ghost magnetic shine" type="button" onclick="window.print()" aria-label="Download or print résumé">Download / Print résumé</button>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true">Scroll</div>
+</header>
+
+<main id="main">
+<div class="print-only" aria-hidden="true">
+  <h1>Sujith Kumar Navva</h1>
+  <p>Cybersecurity Remediation Engineer at IBM · Singapore · kumarsujith565@gmail.com</p>
+  <p>linkedin.com/in/sujith-kumar-navva · github.com/sujithnavva · sujithnavva.github.io/sujith.me</p>
+</div>
+
+<section class="metrics" aria-label="Impact metrics">
+  <div class="wrap">
+    <div class="metric-grid">
+      <div class="metric reveal spot tilt shine"><div class="num"><span data-count="1000">0</span>+</div><p class="lbl">endpoints covered by the enterprise XDR rollout I led</p></div>
+      <div class="metric reveal d1 spot"><div class="num"><span data-count="60">0</span>%</div><p class="lbl">reduction in mean-time-to-detect (MTTD) after deployment</p></div>
+      <div class="metric reveal d2 spot"><div class="num"><span data-count="100">0</span>%</div><p class="lbl">monitoring continuity held during a critical SIEM recovery</p></div>
+      <div class="metric reveal d3 spot"><div class="num">+<span data-count="30">0</span>%</div><p class="lbl">operational efficiency from security automation I built</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <p class="kicker reveal">About</p>
+    <h2 id="about-h" class="reveal">Builder first.<br><span class="dim">Defender by design.</span></h2>
+    <p class="lede reveal">I started by <strong>building</strong> the banking apps millions of people trust — then crossed over to <strong>defending</strong> them. That builder-to-defender path shapes everything I do: I know how systems break because I know how they're made.</p>
+    <div class="about-grid">
+      <div class="panel reveal">
+        <h3>The short version</h3>
+        <p>Cybersecurity Engineer with <strong>4+ years</strong> across Security Engineering, Cloud Security, Application Security, Threat Detection and Security Operations.</p>
+        <p>Hands-on with <strong>XDR, SIEM, PAM, AWS Security</strong>, vulnerability management, incident response, security automation and compliance.</p>
+        <p>A proven track record of deploying enterprise security solutions, reducing risk, automating operations, and securing <strong>regulated banking and payment infrastructure</strong> — now doing remediation engineering at <strong>IBM</strong>.</p>
+      </div>
+      <div class="panel reveal d1">
+        <h3>The arc</h3>
+        <div class="arc">
+          <div class="arc-step"><div class="arc-dot" aria-hidden="true">🏦</div><div><h4>Built banking at DBS</h4><p>Internet &amp; Mobile Banking frontends, then application security.</p></div></div>
+          <div class="arc-step"><div class="arc-dot" aria-hidden="true">🛡️</div><div><h4>Defended payments at NETS</h4><p>XDR, PAM and SIEM across enterprise and cloud estates.</p></div></div>
+          <div class="arc-step"><div class="arc-dot" aria-hidden="true">🎓</div><div><h4>Sharpened at NTU</h4><p>MSc in Cybersecurity, Nanyang Technological University.</p></div></div>
+          <div class="arc-step"><div class="arc-dot" aria-hidden="true">🔧</div><div><h4>Remediating at IBM</h4><p>Root-cause fixes that stop incidents from coming back.</p></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="codewin reveal no-print" aria-label="Animated code sample">
+      <div class="codebar"><span class="cdot" style="background:#ff5f57"></span><span class="cdot" style="background:#febc2e"></span><span class="cdot" style="background:#28c840"></span><span style="margin-left:8px">sentinelkit — scan.py</span></div>
+      <div class="codebody" id="codeBody" aria-hidden="true"></div>
+    </div>
+    <div class="journey reveal" aria-label="Career journey">
+      <div class="jcard tilt shine" style="--brand:#0F62FE"><svg class="brand-logo wide jlogo" aria-hidden="true" focusable="false"><use href="#logo-ibm"></use></svg><span class="sr-only">IBM</span><p class="sub">Remediation · 2026—</p></div>
+      <div class="jcard tilt shine" style="--brand:#2f6fe4"><div class="logo-plate"><svg class="plate-logo" aria-hidden="true" focusable="false"><use href="#logo-nets"></use></svg></div><span class="sr-only">NETS</span><p class="sub">Payments defence · 2025–26</p></div>
+      <div class="jcard tilt shine" style="--brand:#ff3b30"><div class="logo-plate"><svg class="plate-logo" aria-hidden="true" focusable="false"><use href="#logo-dbs"></use></svg></div><span class="sr-only">DBS</span><p class="sub">Builder → AppSec · 2022–24</p></div>
+      <div class="jcard tilt shine" style="--brand:#e01932"><div class="logo-plate"><img class="plate-logo ntu" src="data:image/png;base64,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" alt="" aria-hidden="true"></div><span class="sr-only">NTU — Nanyang Technological University</span><p class="sub">MSc Cybersecurity</p></div>
+    </div>
+
+  </div>
+</section>
+
+<section id="experience" aria-labelledby="exp-h">
+  <div class="wrap">
+    <p class="kicker reveal">Experience</p>
+    <h2 id="exp-h" class="reveal">Where I've<br><span class="dim">held the line.</span></h2>
+    <div class="timeline" id="timeline"><div class="drawline" aria-hidden="true"></div>
+
+      <article class="job now reveal">
+        <div class="job-card tilt shine">
+          <div class="job-head">
+            <div style="--brand:#0F62FE"><h3><svg class="brand-logo wide job-logo" aria-hidden="true" focusable="false"><use href="#logo-ibm"></use></svg>IBM</h3><p class="role">Cybersecurity Remediation Engineer · Full-time · Singapore</p></div>
+            <span class="when"><span class="live">●</span> Dec 2026 – Present</span>
+          </div>
+          <ul>
+            <li>Support <strong>containment, recovery and post-incident remediation</strong> — root causes identified, technical fixes implemented, recurrence reduced.</li>
+            <li>Partner with product, engineering and infrastructure teams to <strong>embed security within existing practices</strong>.</li>
+            <li>Security and risk assessments of applications, platforms and infrastructure, including <strong>threat modeling</strong> and targeted technical review.</li>
+            <li>Apply security principles across availability, authentication, authorization, confidentiality and integrity.</li>
+            <li>Create technical documentation with <strong>remediation guidance</strong> and security best practices.</li>
+            <li>Develop and implement tools supporting <strong>detection, prevention and analysis</strong> of security threats.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job reveal">
+        <div class="job-card tilt shine">
+          <div class="job-head">
+            <div style="--brand:#2f6fe4"><h3><span class="logo-plate mini" aria-hidden="true"><svg class="plate-logo" focusable="false"><use href="#logo-nets"></use></svg></span>NETS</h3><p class="role">Cybersecurity Engineer · Network for Electronic Transfers · Singapore</p></div>
+            <span class="when">May 2025 – Dec 2026</span>
+          </div>
+          <ul>
+            <li><strong>XDR deployment:</strong> led the enterprise-wide Trend Micro Vision One rollout as Project Manager across <strong>1,000+ endpoints</strong>, cutting MTTD by <strong>60%</strong>.</li>
+            <li><strong>PAM architecture:</strong> implemented BeyondTrust PAM across servers and cloud workloads with dual-control enforcement and centralized privilege governance.</li>
+            <li><strong>Data security:</strong> deployed AWS Macie across enterprise S3 for automated PII discovery and compliance reporting.</li>
+            <li><strong>System resilience:</strong> recovered LogRhythm SIEM from critical infrastructure failure with <strong>100% monitoring continuity</strong> and log integrity.</li>
+            <li><strong>Automation:</strong> Python and Java scripts for compliance validation and patch auditing, lifting efficiency by <strong>30%</strong>.</li>
+            <li><strong>Vulnerability management:</strong> Tenable Nessus assessments and remediation coordination across hybrid environments.</li>
+            <li><strong>Cloud logging:</strong> integrated Amazon Security Lake with ELK for centralized aggregation and cross-platform threat correlation.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job reveal">
+        <div class="job-card tilt shine">
+          <div class="job-head">
+            <div style="--brand:#ff3b30"><h3><span class="logo-plate mini" aria-hidden="true"><svg class="plate-logo" focusable="false"><use href="#logo-dbs"></use></svg></span>DBS Bank</h3><p class="role">Application Security Engineer (L2) / Developer · Singapore</p></div>
+            <span class="when">Jul 2022 – Aug 2024</span>
+          </div>
+          <ul>
+            <li>Built and maintained DBS <strong>Internet &amp; Mobile Banking</strong> frontends — Cards &amp; Cashline domain, React.js and TypeScript.</li>
+            <li>Application security assessments across <strong>authentication, authorization, session management and API security</strong>.</li>
+            <li>Secure code reviews enforcing <strong>OWASP Top 10</strong>, secure SDLC and <strong>MAS TRM</strong> requirements.</li>
+            <li>Incident response and production support — investigations, root-cause analysis, MAS resilience exercises.</li>
+            <li><strong>OAuth security:</strong> token-theft PoCs and mitigations — token binding and request signing for banking APIs.</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="projects" aria-labelledby="proj-h">
+  <div class="wrap">
+    <p class="kicker reveal">Projects</p>
+    <h2 id="proj-h" class="reveal">Work that<br><span class="dim">moved the needle.</span></h2>
+    <div class="bento">
+
+      <article class="card wide reveal spot tilt shine">
+        <div class="icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" stroke="#64d2ff" stroke-width="1.8"/><circle cx="12" cy="12" r="7.5" stroke="#2997ff" stroke-width="1.4" opacity=".6"/><circle cx="12" cy="12" r="11" stroke="#bf5af2" stroke-width="1.2" opacity=".4"/></svg></div>
+        <p class="org">NETS Group</p>
+        <h3>Enterprise XDR Rollout</h3>
+        <div class="big">2,000+</div>
+        <p>systems and endpoints under <strong>automated threat response</strong> with Trend Micro Vision One — enterprise-wide visibility, faster detection, response at machine speed.</p>
+        <div class="tags"><span class="tag">Trend Micro Vision One</span><span class="tag">XDR</span><span class="tag">Threat Response</span></div>
+      </article>
+
+      <article class="card reveal d1 spot tilt shine">
+        <div class="icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="5" y="10" width="14" height="10" rx="2.5" stroke="#30d158" stroke-width="1.8"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="#30d158" stroke-width="1.8"/><circle cx="12" cy="15" r="1.8" fill="#30d158"/></svg></div>
+        <p class="org">NETS Group</p>
+        <h3>Hybrid Cloud PAM Transformation</h3>
+        <p>Extended on-prem PAM to cloud workloads via <strong>One-Way Domain Trust</strong> and Domain Join architecture, with enterprise <strong>Dual-Control</strong> — second-level approval for high-risk admin actions.</p>
+        <div class="tags"><span class="tag">BeyondTrust PAM</span><span class="tag">Zero Trust</span><span class="tag">Cloud Identity</span></div>
+      </article>
+
+      <article class="card reveal spot tilt shine">
+        <div class="icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 3l7 4v5c0 4.4-3 8.2-7 9.5C8 20.2 5 16.4 5 12V7l7-4z" stroke="#ff9f0a" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="11" r="2.4" stroke="#ff9f0a" stroke-width="1.6"/></svg></div>
+        <p class="org">Threat Intelligence</p>
+        <h3>Threat Intel Honeypots</h3>
+        <p>Designed <strong>Azure/GCP honeypots</strong> integrated with ELK for real-time threat intelligence gathering — watching attackers work, safely.</p>
+        <div class="tags"><span class="tag">Azure</span><span class="tag">GCP</span><span class="tag">ELK Stack</span></div>
+      </article>
+
+      <article class="card half reveal d1 spot tilt shine">
+        <div class="icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="18" height="13" rx="2.5" stroke="#2997ff" stroke-width="1.8"/><line x1="3" y1="10.5" x2="21" y2="10.5" stroke="#2997ff" stroke-width="1.8"/></svg></div>
+        <p class="org">DBS Bank</p>
+        <h3>DBS Cards Domain — iBanking &amp; mBanking</h3>
+        <p>Developed and optimized the <strong>Cards &amp; Cashline</strong> domains for Internet and Mobile Banking — intelligent fund structures and interactive carousel features, at <strong>100% secure-coding and MAS TRM compliance</strong>.</p>
+        <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">MAS TRM</span><span class="tag">Secure SDLC</span></div>
+      </article>
+
+      <article class="card half reveal d2 spot tilt shine">
+        <div class="icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M5 5l6 7-6 7M13 19h7" stroke="#bf5af2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <p class="org">Open Source · In Progress</p>
+        <h3>SentinelKit</h3>
+        <p>A <strong>zero-dependency Python security toolkit</strong> I'm building in the open — HTTP header scoring, brute-force log detection, secrets scanning, a unified risk score and reports. One CLI, no installs, instant answers.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Detection</span><span class="tag">Automation</span></div>
+        <p style="margin-top:18px;flex:none"><a href="https://github.com/sujithnavva" target="_blank" rel="noopener">Follow the build on GitHub →</a></p>
+      </article>
+
+    </div>
+
+    <div class="carousel reveal no-print" aria-roledescription="carousel" aria-label="Featured projects carousel">
+      <div class="car-view" id="carView" tabindex="0" aria-label="Project slides, scroll or use arrow buttons">
+        <div class="car-track"><article class="slide" tabindex="0" aria-label="Enterprise XDR Rollout"><div class="art" style="background:linear-gradient(135deg,#062a52,#0a3d91 45%,#123)" aria-hidden="true"><svg width="100%" height="100%" viewBox="0 0 800 340" preserveAspectRatio="none" aria-hidden="true"><circle cx="660" cy="70" r="150" fill="none" stroke="rgba(255,255,255,.14)"/><circle cx="660" cy="70" r="95" fill="none" stroke="rgba(255,255,255,.1)"/><circle cx="660" cy="70" r="42" fill="rgba(255,255,255,.06)"/></svg></div><p class="org">NETS Group</p><h3>Enterprise XDR Rollout</h3><p>2,000+ systems under automated threat response with Trend Micro Vision One.</p><div class="tags"><span class="tag">Trend Micro Vision One</span><span class="tag">XDR</span><span class="tag">Threat Response</span></div></article>
+<article class="slide" tabindex="0" aria-label="Hybrid Cloud PAM Transformation"><div class="art" style="background:linear-gradient(135deg,#06351f,#0b5c36 45%,#0a1a12)" aria-hidden="true"><svg width="100%" height="100%" viewBox="0 0 800 340" preserveAspectRatio="none" aria-hidden="true"><circle cx="660" cy="70" r="150" fill="none" stroke="rgba(255,255,255,.14)"/><circle cx="660" cy="70" r="95" fill="none" stroke="rgba(255,255,255,.1)"/><circle cx="660" cy="70" r="42" fill="rgba(255,255,255,.06)"/></svg></div><p class="org">NETS Group</p><h3>Hybrid Cloud PAM Transformation</h3><p>On-prem PAM extended to cloud with One-Way Domain Trust, Domain Join and enterprise Dual-Control.</p><div class="tags"><span class="tag">BeyondTrust PAM</span><span class="tag">Zero Trust</span><span class="tag">Cloud Identity</span></div></article>
+<article class="slide" tabindex="0" aria-label="Threat Intel Honeypots"><div class="art" style="background:linear-gradient(135deg,#4a2a05,#8a5208 45%,#1c1206)" aria-hidden="true"><svg width="100%" height="100%" viewBox="0 0 800 340" preserveAspectRatio="none" aria-hidden="true"><circle cx="660" cy="70" r="150" fill="none" stroke="rgba(255,255,255,.14)"/><circle cx="660" cy="70" r="95" fill="none" stroke="rgba(255,255,255,.1)"/><circle cx="660" cy="70" r="42" fill="rgba(255,255,255,.06)"/></svg></div><p class="org">Threat Intelligence</p><h3>Threat Intel Honeypots</h3><p>Azure/GCP honeypots wired into ELK for real-time threat intelligence gathering.</p><div class="tags"><span class="tag">Azure</span><span class="tag">GCP</span><span class="tag">ELK Stack</span></div></article>
+<article class="slide" tabindex="0" aria-label="DBS Cards Domain — iBanking &amp; mBanking"><div class="art" style="background:linear-gradient(135deg,#4a0f22,#8a1c3f 45%,#1c0810)" aria-hidden="true"><svg width="100%" height="100%" viewBox="0 0 800 340" preserveAspectRatio="none" aria-hidden="true"><circle cx="660" cy="70" r="150" fill="none" stroke="rgba(255,255,255,.14)"/><circle cx="660" cy="70" r="95" fill="none" stroke="rgba(255,255,255,.1)"/><circle cx="660" cy="70" r="42" fill="rgba(255,255,255,.06)"/></svg></div><p class="org">DBS Bank</p><h3>DBS Cards Domain — iBanking &amp; mBanking</h3><p>Cards &amp; Cashline features at 100% secure-coding and MAS TRM compliance.</p><div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">MAS TRM</span></div></article>
+<article class="slide" tabindex="0" aria-label="SentinelKit"><div class="art" style="background:linear-gradient(135deg,#2c0a4a,#5b21b6 45%,#12071f)" aria-hidden="true"><svg width="100%" height="100%" viewBox="0 0 800 340" preserveAspectRatio="none" aria-hidden="true"><circle cx="660" cy="70" r="150" fill="none" stroke="rgba(255,255,255,.14)"/><circle cx="660" cy="70" r="95" fill="none" stroke="rgba(255,255,255,.1)"/><circle cx="660" cy="70" r="42" fill="rgba(255,255,255,.06)"/></svg></div><p class="org">Open Source · In Progress</p><h3>SentinelKit</h3><p>Zero-dependency Python toolkit: header scoring, brute-force log detection, secrets scanning, unified risk score.</p><div class="tags"><span class="tag">Python</span><span class="tag">Detection</span><span class="tag">Automation</span></div></article>
+</div>
+      </div>
+      <div class="car-btns">
+        <button class="car-btn" id="carPrev" type="button" aria-label="Previous project">‹</button>
+        <button class="car-btn" id="carNext" type="button" aria-label="Next project">›</button>
+      </div>
+      <div class="car-dots" id="carDots" role="tablist" aria-label="Choose project slide"></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" aria-labelledby="skills-h">
+  <div class="wrap">
+    <p class="kicker reveal">Skills</p>
+    <h2 id="skills-h" class="reveal">The full<br><span class="dim">arsenal.</span></h2>
+    <div class="marquee no-print" aria-hidden="true"><div class="mq-track" id="mq"></div></div>
+    <div class="logo-rows no-print" aria-label="Technologies">
+      <div class="logo-row"><span class="logo-chip" style="--brand:#3776AB"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-python"></use></svg>Python</span><span class="logo-chip" style="--brand:#F89820"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-openjdk"></use></svg>Java</span><span class="logo-chip" style="--brand:#61DAFB"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-react"></use></svg>React</span><span class="logo-chip" style="--brand:#3178C6"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-typescript"></use></svg>TypeScript</span><span class="logo-chip" style="--brand:#FF9900"><svg class="brand-logo wide" aria-hidden="true" focusable="false"><use href="#logo-amazonaws"></use></svg>AWS</span><span class="logo-chip" style="--brand:#0078D4"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-microsoftazure"></use></svg>Azure</span><span class="logo-chip" style="--brand:#4285F4"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-googlecloud"></use></svg>GCP</span><span class="logo-chip" style="--brand:#2496ED"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-docker"></use></svg>Docker</span><span class="logo-chip" style="--brand:#D24939"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-jenkins"></use></svg>Jenkins</span><span class="logo-chip" style="--brand:#3776AB"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-python"></use></svg>Python</span><span class="logo-chip" style="--brand:#F89820"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-openjdk"></use></svg>Java</span><span class="logo-chip" style="--brand:#61DAFB"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-react"></use></svg>React</span><span class="logo-chip" style="--brand:#3178C6"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-typescript"></use></svg>TypeScript</span><span class="logo-chip" style="--brand:#FF9900"><svg class="brand-logo wide" aria-hidden="true" focusable="false"><use href="#logo-amazonaws"></use></svg>AWS</span><span class="logo-chip" style="--brand:#0078D4"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-microsoftazure"></use></svg>Azure</span><span class="logo-chip" style="--brand:#4285F4"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-googlecloud"></use></svg>GCP</span><span class="logo-chip" style="--brand:#2496ED"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-docker"></use></svg>Docker</span><span class="logo-chip" style="--brand:#D24939"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-jenkins"></use></svg>Jenkins</span></div>
+      <div class="logo-row rev"><span class="logo-chip" style="--brand:#00BFB3"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-elasticstack"></use></svg>ELK Stack</span><span class="logo-chip wordmark" style="--brand:#8E6BC8"><span class="wm" aria-hidden="true">LR</span>LogRhythm</span><span class="logo-chip wordmark" style="--brand:#00A651"><span class="wm" aria-hidden="true">BT</span>BeyondTrust</span><span class="logo-chip wordmark" style="--brand:#4C9BE8"><span class="wm" aria-hidden="true">CA</span>CyberArk</span><span class="logo-chip wordmark" style="--brand:#00B0B9"><span class="wm" aria-hidden="true">TN</span>Tenable</span><span class="logo-chip" style="--brand:#D71921"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-trendmicro"></use></svg>Trend Micro</span><span class="logo-chip wordmark" style="--brand:#C8102E"><span class="wm" aria-hidden="true">M&amp;A</span>MITRE ATT&amp;CK</span><span class="logo-chip" style="--brand:#FFFFFF"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-owasp"></use></svg>OWASP</span><span class="logo-chip" style="--brand:#5391FE"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-powershell"></use></svg>PowerShell</span><span class="logo-chip" style="--brand:#4EAA25"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-gnubash"></use></svg>Bash</span><span class="logo-chip" style="--brand:#00BFB3"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-elasticstack"></use></svg>ELK Stack</span><span class="logo-chip wordmark" style="--brand:#8E6BC8"><span class="wm" aria-hidden="true">LR</span>LogRhythm</span><span class="logo-chip wordmark" style="--brand:#00A651"><span class="wm" aria-hidden="true">BT</span>BeyondTrust</span><span class="logo-chip wordmark" style="--brand:#4C9BE8"><span class="wm" aria-hidden="true">CA</span>CyberArk</span><span class="logo-chip wordmark" style="--brand:#00B0B9"><span class="wm" aria-hidden="true">TN</span>Tenable</span><span class="logo-chip" style="--brand:#D71921"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-trendmicro"></use></svg>Trend Micro</span><span class="logo-chip wordmark" style="--brand:#C8102E"><span class="wm" aria-hidden="true">M&amp;A</span>MITRE ATT&amp;CK</span><span class="logo-chip" style="--brand:#FFFFFF"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-owasp"></use></svg>OWASP</span><span class="logo-chip" style="--brand:#5391FE"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-powershell"></use></svg>PowerShell</span><span class="logo-chip" style="--brand:#4EAA25"><svg class="brand-logo" aria-hidden="true" focusable="false"><use href="#logo-gnubash"></use></svg>Bash</span></div>
+    </div>
+
+    <div class="skill-grid">
+      <div class="skill reveal tilt shine"><h3><span class="dot" style="background:#2997ff"></span>Threat Detection</h3><div class="chips"><span class="chip">ELK Stack</span><span class="chip">LogRhythm SIEM</span><span class="chip">MITRE ATT&amp;CK</span><span class="chip">Threat Hunting</span><span class="chip">Trend Micro Vision One (XDR)</span></div></div>
+      <div class="skill reveal d1 tilt shine"><h3><span class="dot" style="background:#30d158"></span>Identity Management</h3><div class="chips"><span class="chip">AWS IAM</span><span class="chip">BeyondTrust PAM</span><span class="chip">CyberArk</span><span class="chip">Privileged Access Management</span><span class="chip">Zero Trust</span></div></div>
+      <div class="skill reveal d2 tilt shine"><h3><span class="dot" style="background:#bf5af2"></span>AppSec &amp; Forensics</h3><div class="chips"><span class="chip">API Security</span><span class="chip">BinDiff</span><span class="chip">IDA Pro</span><span class="chip">Malware Analysis</span><span class="chip">OWASP Top 10</span><span class="chip">Penetration Testing</span><span class="chip">Reverse Engineering</span></div></div>
+      <div class="skill reveal tilt shine"><h3><span class="dot" style="background:#64d2ff"></span>Cloud &amp; Infrastructure</h3><div class="chips"><span class="chip">AWS Security Lake</span><span class="chip">AWS Macie</span><span class="chip">Azure</span><span class="chip">Docker</span><span class="chip">GCP</span><span class="chip">Jenkins</span></div></div>
+      <div class="skill reveal d1 tilt shine"><h3><span class="dot" style="background:#ff9f0a"></span>Compliance</h3><div class="chips"><span class="chip">ISO 27001</span><span class="chip">MAS TRM</span><span class="chip">PCI DSS</span><span class="chip">SOX</span></div></div>
+      <div class="skill reveal d2 tilt shine"><h3><span class="dot" style="background:#ff6482"></span>Languages</h3><div class="chips"><span class="chip">Python</span><span class="chip">Java</span><span class="chip">TypeScript</span><span class="chip">React</span><span class="chip">Bash</span><span class="chip">PowerShell</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="education" aria-labelledby="edu-h">
+  <div class="wrap">
+    <p class="kicker reveal">Education &amp; Certification</p>
+    <h2 id="edu-h" class="reveal">Always<br><span class="dim">leveling up.</span></h2>
+    <div class="edu-grid">
+      <div class="edu reveal tilt shine"><p class="deg">Master of Science</p><h3>Cybersecurity</h3><p>Nanyang Technological University (NTU)</p><p class="yr">Aug 2024 – Jan 2026</p></div>
+      <div class="edu reveal d1 tilt shine"><p class="deg">Bachelor of Technology</p><h3>Computer Science Engineering</h3><p>SRM Institute of Science and Technology</p><p class="yr">Jun 2018 – Sep 2022</p></div>
+      <div class="edu reveal d2 tilt shine"><p class="deg">Certification</p><h3>AWS Certified Security – Specialty</h3><p>Amazon Web Services</p><span class="badge">In progress</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" aria-labelledby="contact-h">
+  <div class="orb orb1" aria-hidden="true" style="top:-220px;left:8%"></div>
+  <div class="orb orb2" aria-hidden="true" style="bottom:-260px;right:6%"></div>
+  <div class="wrap" style="position:relative;z-index:2">
+    <p class="kicker reveal">Contact</p>
+    <h2 id="contact-h" class="reveal">Let's secure<br><span style="background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent">what's next.</span></h2>
+    <p class="lede reveal">Based in Singapore. Open to conversations on security engineering, detection, and building things that hold up under attack.</p>
+    <div class="contact-btns reveal">
+      <a class="btn btn-primary magnetic shine" href="mailto:kumarsujith565@gmail.com">kumarsujith565@gmail.com</a>
+      <a class="btn btn-ghost magnetic shine" href="https://www.linkedin.com/in/sujith-kumar-navva" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-ghost magnetic shine" href="https://github.com/sujithnavva" target="_blank" rel="noopener">GitHub</a>
+      <button class="btn btn-ghost magnetic shine" type="button" onclick="window.print()">Download / Print résumé</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="foot-in">
+    <span>© <span id="yr">2026</span> Sujith Kumar Navva · Singapore</span>
+    <span><a href="https://sujithnavva.github.io/sujith.me/">sujithnavva.github.io/sujith.me</a> · Built as a single self-contained page — no trackers, no external requests.</span>
+    <span>All product and company names and logos are trademarks of their respective owners.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.getElementById("yr").textContent = new Date().getFullYear();
+
+  /* skills marquee (duplicated for seamless loop) */
+  var skills = ["XDR","SIEM","PAM","AWS Security","Threat Hunting","MITRE ATT&CK","Zero Trust","API Security","Incident Response","ELK Stack","Python","MAS TRM","Vulnerability Management","Security Automation","OWASP Top 10","Cloud Security"];
+  var mq = document.getElementById("mq");
+  var html = skills.map(function(s){return '<span class="mq-item">'+s+'</span>';}).join("");
+  mq.innerHTML = html + html;
+
+  /* scroll progress */
+  var bar = document.getElementById("progress");
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }
+  document.addEventListener("scroll", onScroll, {passive:true});
+  onScroll();
+
+  /* reveal on scroll */
+  var revealEls = document.querySelectorAll(".reveal");
+  if (reduced || !("IntersectionObserver" in window)) {
+    revealEls.forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, {threshold:.12, rootMargin:"0px 0px -6% 0px"});
+    revealEls.forEach(function(el){ io.observe(el); });
+  }
+
+  /* animated counters */
+  function animateCount(el){
+    var target = parseInt(el.getAttribute("data-count"), 10);
+    if (reduced) { el.textContent = target.toLocaleString("en-US"); return; }
+    var dur = 1600, start = null;
+    function step(ts){
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 4);
+      el.textContent = Math.round(target * eased).toLocaleString("en-US");
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var counters = document.querySelectorAll("[data-count]");
+  if ("IntersectionObserver" in window) {
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { animateCount(e.target); cio.unobserve(e.target); }
+      });
+    }, {threshold:.5});
+    counters.forEach(function(el){ cio.observe(el); });
+  } else {
+    counters.forEach(animateCount);
+  }
+
+  /* spotlight hover tracking */
+  if (window.matchMedia("(hover:hover)").matches) {
+    document.querySelectorAll(".spot").forEach(function(el){
+      el.addEventListener("pointermove", function(ev){
+        var r = el.getBoundingClientRect();
+        el.style.setProperty("--mx", ((ev.clientX - r.left) / r.width * 100) + "%");
+        el.style.setProperty("--my", ((ev.clientY - r.top) / r.height * 100) + "%");
+      });
+    });
+  }
+
+  /* gentle hero parallax */
+  if (!reduced && window.matchMedia("(hover:hover)").matches) {
+    var heroIn = document.querySelector(".hero-in");
+    var radar = document.querySelector(".radar");
+    document.querySelector(".hero").addEventListener("pointermove", function(ev){
+      var x = (ev.clientX / window.innerWidth - .5), y = (ev.clientY / window.innerHeight - .5);
+      heroIn.style.transform = "translate(" + (x * -10) + "px," + (y * -8) + "px)";
+      radar.style.transform = "translate(calc(-50% + " + (x * 22) + "px), calc(-54% + " + (y * 18) + "px))";
+    });
+  }
+
+  /* ---- intro sequence ---- */
+  var intro=document.getElementById("intro");
+  function finishIntro(instant){
+    document.body.classList.remove("intro-lock");
+    document.body.classList.add("ready");
+    if(!intro)return;
+    if(instant){intro.classList.add("gone");return;}
+    intro.classList.add("done");
+    setTimeout(function(){intro.classList.add("gone");},800);
+  }
+  var seen=false;
+  try{seen=sessionStorage.getItem("sk-intro")==="1";}catch(e){}
+  if(reduced||seen){finishIntro(true);}
+  else{
+    document.body.classList.add("intro-lock");
+    var name="SUJITH KUMAR NAVVA", nameEl=document.getElementById("introName");
+    nameEl.innerHTML=name.split("").map(function(c,i){
+      return '<span style="animation-delay:'+(0.15+i*0.045)+'s">'+(c===" "?"&nbsp;":c)+'</span>';
+    }).join("");
+    var term=document.getElementById("introTerm"), line="$ whoami → sujith.kumar.navva", ti=0;
+    var typer=setInterval(function(){
+      term.textContent=line.slice(0,++ti);
+      if(ti>=line.length)clearInterval(typer);
+    },34);
+    var introDone=false;
+    function endIntro(){
+      if(introDone)return; introDone=true;
+      clearInterval(typer);
+      try{sessionStorage.setItem("sk-intro","1");}catch(e){}
+      finishIntro(false);
+    }
+    setTimeout(endIntro,1650);
+    intro.addEventListener("click",endIntro);
+    document.addEventListener("keydown",function h(e){
+      if(!introDone&&(e.key==="Escape"||e.key==="Enter"||e.key===" ")){endIntro();document.removeEventListener("keydown",h);}
+    });
+    document.getElementById("introSkip").addEventListener("click",endIntro);
+  }
+
+  /* ---- heading word reveals ---- */
+  document.querySelectorAll("h2").forEach(function(h){
+    if(reduced)return;
+    var walk=function(node){
+      Array.prototype.slice.call(node.childNodes).forEach(function(n){
+        if(n.nodeType===3&&n.textContent.trim()){
+          var frag=document.createDocumentFragment();
+          n.textContent.split(/(\s+)/).forEach(function(part){
+            if(!part.trim()){frag.appendChild(document.createTextNode(part));return;}
+            var w=document.createElement("span");w.className="w";
+            var inner=document.createElement("span");inner.textContent=part;
+            w.appendChild(inner);frag.appendChild(w);
+          });
+          node.replaceChild(frag,n);
+        }else if(n.nodeType===1&&n.tagName!=="BR"){walk(n);}
+      });
+    };
+    walk(h); h.classList.add("split");
+    h.querySelectorAll(".w>span").forEach(function(sp,i){sp.style.transitionDelay=(i*0.07)+"s";});
+    if("IntersectionObserver" in window){
+      var hio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){h.classList.add("in");hio.disconnect();}});},{threshold:.35});
+      hio.observe(h);
+    }else h.classList.add("in");
+  });
+
+  /* ---- typing code window ---- */
+  var codeEl=document.getElementById("codeBody");
+  var codeLines=[
+    '<span class="tok-c"># sentinelkit — one CLI, zero dependencies</span>',
+    '<span class="tok-k">from</span> sentinelkit <span class="tok-k">import</span> scan',
+    '',
+    'report = scan.<span class="tok-f">run</span>(',
+    '    headers=<span class="tok-s">"https://example.com"</span>,',
+    '    logs=<span class="tok-s">"auth.log"</span>, secrets=<span class="tok-s">"./src"</span>)',
+    '',
+    '<span class="tok-k">if</span> report.risk &gt; <span class="tok-n">70</span>:',
+    '    alert.<span class="tok-f">page</span>(<span class="tok-s">"brute-force pattern detected"</span>)',
+    '',
+    '<span class="tok-g">✓ headers graded · logs parsed · secrets redacted</span>',
+    '<span class="tok-g">✓ unified risk score → report.html</span>'
+  ];
+  if(codeEl){
+    if(reduced){codeEl.innerHTML=codeLines.join("\n");}
+    else{
+      var li=0;
+      (function typeLine(){
+        if(li<=codeLines.length){
+          codeEl.innerHTML=codeLines.slice(0,li).join("\n")+(li?"\n":"")+'<span class="cursor"></span>';
+          li++; setTimeout(typeLine, li===1?500:340);
+        }else{
+          setTimeout(function(){li=0;typeLine();},4200);
+        }
+      })();
+    }
+  }
+
+  /* ---- projects carousel ---- */
+  var carView=document.getElementById("carView");
+  if(carView){
+    var slides=carView.querySelectorAll(".slide"), dotsWrap=document.getElementById("carDots"), cur=0, timer=null;
+    slides.forEach(function(_,i){
+      var d=document.createElement("button");
+      d.className="car-dot";d.type="button";d.setAttribute("role","tab");
+      d.setAttribute("aria-label","Go to project "+(i+1));
+      d.addEventListener("click",function(){go(i);restart();});
+      dotsWrap.appendChild(d);
+    });
+    var dots=dotsWrap.querySelectorAll(".car-dot");
+    function paint(){dots.forEach(function(d,i){d.setAttribute("aria-current",i===cur?"true":"false");});}
+    function go(i){
+      cur=(i+slides.length)%slides.length;
+      carView.scrollTo({left:slides[cur].offsetLeft-carView.offsetLeft-8,behavior:reduced?"auto":"smooth"});
+      paint();
+    }
+    document.getElementById("carPrev").addEventListener("click",function(){go(cur-1);restart();});
+    document.getElementById("carNext").addEventListener("click",function(){go(cur+1);restart();});
+    carView.addEventListener("keydown",function(e){
+      if(e.key==="ArrowRight"){e.preventDefault();go(cur+1);restart();}
+      if(e.key==="ArrowLeft"){e.preventDefault();go(cur-1);restart();}
+    });
+    var scrollT;
+    carView.addEventListener("scroll",function(){
+      clearTimeout(scrollT);
+      scrollT=setTimeout(function(){
+        var best=0,bd=1e9;
+        slides.forEach(function(sl,i){
+          var dist=Math.abs(sl.offsetLeft-carView.offsetLeft-carView.scrollLeft);
+          if(dist<bd){bd=dist;best=i;}
+        });
+        cur=best;paint();
+      },90);
+    },{passive:true});
+    function restart(){
+      if(reduced)return;
+      clearInterval(timer);
+      timer=setInterval(function(){go(cur+1);},5200);
+    }
+    var car=document.querySelector(".carousel");
+    car.addEventListener("pointerenter",function(){clearInterval(timer);});
+    car.addEventListener("pointerleave",restart);
+    car.addEventListener("focusin",function(){clearInterval(timer);});
+    car.addEventListener("focusout",restart);
+    paint(); restart();
+  }
+
+  /* ---- 3D tilt + magnetic buttons ---- */
+  if(!reduced&&window.matchMedia("(hover:hover)").matches){
+    document.querySelectorAll(".tilt").forEach(function(el){
+      el.addEventListener("pointermove",function(ev){
+        var r=el.getBoundingClientRect();
+        var x=(ev.clientX-r.left)/r.width-.5, y=(ev.clientY-r.top)/r.height-.5;
+        el.style.transform="perspective(900px) rotateX("+(-y*6)+"deg) rotateY("+(x*7)+"deg) translateY(-4px)";
+      });
+      el.addEventListener("pointerleave",function(){el.style.transform="";});
+    });
+    document.querySelectorAll(".magnetic").forEach(function(el){
+      el.addEventListener("pointermove",function(ev){
+        var r=el.getBoundingClientRect();
+        el.style.transform="translate("+((ev.clientX-r.left-r.width/2)*.18)+"px,"+((ev.clientY-r.top-r.height/2)*.28)+"px)";
+      });
+      el.addEventListener("pointerleave",function(){el.style.transform="";});
+    });
+  }
+
+  /* ---- timeline draw + orb parallax on scroll ---- */
+  var tl=document.getElementById("timeline");
+  var orbs=document.querySelectorAll(".orb");
+  function motionScroll(){
+    if(tl){
+      var r=tl.getBoundingClientRect(), vh=window.innerHeight;
+      var p=Math.min(Math.max((vh*0.82-r.top)/Math.max(r.height,1),0),1);
+      var dl=tl.querySelector(".drawline");
+      if(dl)dl.style.height=(p*(r.height-16))+"px";
+    }
+    if(!reduced){
+      var y=window.scrollY;
+      orbs.forEach(function(o,i){o.style.translate="0 "+(y*(0.04+i*0.025))+"px";});
+    }
+  }
+  document.addEventListener("scroll",motionScroll,{passive:true});
+  motionScroll();
+})();
+</script>
+</body>
+</html>
